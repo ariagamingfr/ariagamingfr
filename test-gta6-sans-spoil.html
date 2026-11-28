@@ -1,35 +1,35 @@
 <!DOCTYPE html>
 <html lang="fr">
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "GTA 6 : Peut-on aimer le jeu sans être fan de la licence ?",
-  "datePublished": "2026-11-24",
-  "author": {
-    "@type": "Person",
-    "name": "Ariagamingfr",
-    "url": "https://ariagamingfr.github.io/ariagamingfr/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Ariagamingfr",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://ariagamingfr.github.io/ariagamingfr/logo.png"
-    }
-  },
-  "image": "https://ariagamingfr.github.io/ariagamingfr/gta.jpg",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://ariagamingfr.github.io/ariagamingfr/test-gta6-sans-spoil.html"
-  }
-}
-</script>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GTA 6 : Mon test sans spoil — Ariagamingfr</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "GTA 6 : Peut-on aimer le jeu sans être fan de la licence ?",
+    "datePublished": "2026-11-24",
+    "author": {
+      "@type": "Person",
+      "name": "Ariagamingfr",
+      "url": "https://ariagamingfr.github.io/ariagamingfr/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Ariagamingfr",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://ariagamingfr.github.io/ariagamingfr/logo.png"
+      }
+    },
+    "image": "https://ariagamingfr.github.io/ariagamingfr/gta.jpg",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://ariagamingfr.github.io/ariagamingfr/test-gta6-sans-spoil.html"
+    }
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
@@ -51,7 +51,7 @@
       font-family: 'Roboto', sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
     }
 
     h1, h2, h3, .top-logo { font-family: 'Lora', serif; }
@@ -216,13 +216,18 @@
     }
 
     .review-article p {
-      margin-bottom: 1rem;
+      margin-bottom: 1.1rem;
       font-size: 0.98rem;
     }
 
+    /* VIDÉO SOUS L'INTRO */
     .personal-video-section {
-      max-width: 640px;
-      margin: 2rem auto 0;
+      max-width: 680px;
+      margin: 2rem auto;
+      padding: 1.5rem;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
       text-align: center;
     }
 
@@ -248,10 +253,62 @@
 
     .yt-direct-btn:hover { background: var(--accent-dark); }
 
+    /* SUITE DE L'ARTICLE APRÈS LA VIDÉO */
+    .suite-article {
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .suite-article h2 {
+      font-size: 1.35rem;
+      color: #1a1a1a;
+      margin-top: 2rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .suite-article h2:first-child {
+      margin-top: 0;
+    }
+
+    .suite-article ul {
+      margin: 0.5rem 0 1.25rem 1.5rem;
+    }
+
+    .suite-article li {
+      margin-bottom: 0.45rem;
+      font-size: 0.98rem;
+    }
+
+    /* PIED DE PAGE DISCRET */
+    .site-footer {
+      max-width: 1000px;
+      margin: 2rem auto 2.5rem;
+      padding: 0 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .view-counter {
+      opacity: 0.85;
+    }
+
     @media (max-width: 820px) {
       .game-banner {
         grid-template-columns: 1fr;
         padding: 1.4rem;
+      }
+      .review-article {
+        padding: 1.4rem;
+      }
+      .site-footer {
+        flex-direction: column;
+        text-align: center;
       }
     }
   </style>
@@ -297,18 +354,23 @@
       </div>
     </section>
 
-    <!-- 2. CONTENU SANS SPOIL + TA VIDÉO YOUTUBE PERSO -->
+    <!-- 2. ARTICLE : INTRO -> VIDÉO -> SUITE DU TEST -->
     <article class="review-article">
       <h1>GTA 6 : Peut-on aimer le jeu sans être fan de la licence ?</h1>
       <div class="review-meta">Publié le 24 nov. 2026 · Sans spoil · Par Ariagamingfr</div>
 
+      <!-- INTRODUCTION -->
       <p>
         Premières heures dans l'État de Leonida avec Jason et Lucia, l'ADN de Red Dead Redemption 2, un monde ouvert incroyable et des choix qui pèsent sur l'aventure.
       </p>
       <p>
-        Je ne l'attendais pas, et pourtant GTA 6 m'a happée. Le gameplay du jeu se rapproche de celui d'un Red Dead Redemption 2 dans un univers contemporain. L'écriture est mature et il y a un vrai sens de la mise en scène. Le jeu ne brille pas seulement par ses graphismes réalistes et sa technique (incroyable), mais aussi par sa narration. On découvre une histoire dramatique pleine d'émotion sur fond d'une Floride fictive carte postale satirique, ponctuée d'événements trash ou décalés.
+        Je ne l'attendais pas, et pourtant GTA 6 m'a happée. Le gameplay du jeu se rapproche de celui d'un Red Dead Redemption 2 dans un univers contemporain. L'écriture est mature et il y a un vrai sens de la mise en scène.
+      </p>
+      <p>
+        Le jeu ne brille pas seulement par ses graphismes réalistes et sa technique (incroyable), mais aussi par sa narration. On découvre une histoire dramatique pleine d'émotion sur fond d'une Floride fictive carte postale satirique, ponctuée d'événements trash ou décalés.
       </p>
 
+      <!-- TA VIDÉO SOUS L'INTRO -->
       <div class="personal-video-section">
         <h2>Mon test vidéo sans spoil sur YouTube</h2>
         <div class="video-embed-box">
@@ -324,8 +386,64 @@
           ▶ Ouvrir la vidéo directement sur YouTube
         </a>
       </div>
+
+      <!-- SUITE DU TEST APRÈS LA VIDÉO -->
+      <div class="suite-article">
+        <h2>Jason et Lucia : un duo attachant dans l'État de Leonida</h2>
+        <p>Le duo Jason et Lucia fonctionne bien. Les personnages sont jouables en phase alternée puis ensemble :</p>
+        <ul>
+          <li>Jason est un ancien militaire et est plutôt stoïque. Il sait maîtriser ses émotions.</li>
+          <li>Lucia a un tempérament plus affirmé.</li>
+        </ul>
+        <p>Ce sont deux marginaux attachants dont le niveau de la relation évolue selon nos choix et les petites attentions.</p>
+        <p>L'histoire se déroule dans l'État de Leonida, contrasté et vivant (entre archipel tropical, quartiers résidentiels, secteurs plus défavorisés, plages bordées de tours luxueuses et une faune sauvage bien présente). Les personnages secondaires sont marquants, souvent excentriques, et la foule de PNJ aux routines crédibles rend l'ensemble impressionnant de vie (on pourrait passer des heures à tester l'IA du jeu).</p>
+
+        <h2>Détails d'immersion, liberté d'action et profil criminel</h2>
+        <p>La radio (musiques connues rock 80's, rap, latino, électro, et un thème signé Justice), les divers moyens de transport (c'est open bar) et une multitude de petits détails rendent le jeu ultra divertissant et immersif :</p>
+        <ul>
+          <li>Scanner les véhicules pour repérer une alarme ou un traceur ;</li>
+          <li>Ranger le butin dans un sac ou un coffre ;</li>
+          <li>Sécuriser son argent sur un compte ;</li>
+          <li>Une police avec recherche par zone et signalement radio de l'apparence ;</li>
+          <li>L'usage des applications téléphoniques.</li>
+        </ul>
+        <p>Libre à nous d'orienter notre profil criminel. On peut jouer sans tuer inutilement des civils ou des hommes à terre, viser les jambes et désarmer, ou au contraire semer le chaos et basculer vers un profil de psychopathe (le tout avec de vraies conséquences sur le jeu).</p>
+        <p>Par exemple, avec un profil pro ou endurci, ce sont des actes bienveillants qui vous donnent de la concentration (qui permet le ralenti quand vous visez) ; avec un profil violent, c'est le fait de tirer dans la tête qui vous en fera gagner. L'objectif reste de se faire de l'argent : braquages, revente de voitures volées, plongée à la recherche de trésors...</p>
+        <p>Quant aux petites activités qui font crier certains (sport, bricolage, gestion de forme ou de santé), elles restent optionnelles et servent l'immersion sans alourdir.</p>
+
+        <h2>Rythme, découverte et technique sur PS5 standard</h2>
+        <p>Le jeu monte en puissance et il faut vraiment finir les deux premiers chapitres et leurs rebondissements avant de se faire un premier avis, sachant que le plus gros arrive ensuite. La carte est gargantuesque et un fil narratif nous fait parcourir différentes régions (même s'il est possible de parcourir la carte sans attendre).</p>
+        <p>À noter que le jeu ne nous dit pas tout. Il y a des tutoriels distillés avec légèreté. Certaines interactions et le maniement de la manette se découvrent au compte-gouttes en expérimentant : que ce soit les interactions entre Jason et Lucia, le combat au corps à corps ou la conduite (mais c'est vrai que cela relève parfois du bon sens, comme atterrir sur une roue arrière de moto...).</p>
+        <p><strong>Bref, le savoir-faire du studio.</strong></p>
+        <p>Sur PS5 standard, le rendu est déjà réussi (un peu flou pour le fond des paysages, tandis que les intérieurs sont impressionnants tellement ils sont nets et détaillés, et c'est encore bien mieux avec l'HDR activé).</p>
+        <p>Le choix des 30 FPS par le studio pour pousser le niveau de détail (et le nombre de PNJ) fonctionne pleinement, car il a voulu viser au plus haut pour nous livrer une véritable œuvre vidéoludique, un monde ouvert dense, loin d'un jeu arcade ou bac à sable.</p>
+      </div>
     </article>
   </main>
+
+  <footer class="site-footer">
+    <span>© Ariagamingfr</span>
+    <span class="view-counter" id="view-counter">…</span>
+  </footer>
+
+  <script>
+    (function () {
+      const counterEl = document.getElementById('view-counter');
+      fetch('https://api.counterapi.dev/v1/ariagamingfr-test-gta6-sans-spoil/vues/up')
+        .then((res) => res.json())
+        .then((data) => {
+          const count = Number(data && data.count);
+          if (!Number.isNaN(count)) {
+            counterEl.textContent = `${count} ${count > 1 ? 'vues' : 'vue'}`;
+          } else {
+            counterEl.style.display = 'none';
+          }
+        })
+        .catch(() => {
+          counterEl.style.display = 'none';
+        });
+    })();
+  </script>
 
 </body>
 </html>
