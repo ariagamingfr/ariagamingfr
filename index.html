@@ -54,6 +54,14 @@
       --radius: 4px;
     }
 
+    body.dark-mode {
+      --bg: #161616;
+      --box-bg: #202020;
+      --text: #eceae4;
+      --muted: #b0ada6;
+      --line: #343434;
+    }
+
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Roboto', sans-serif;
@@ -67,7 +75,7 @@
 
     /* EN-TÊTE SUPÉRIEUR (Zone Blanche avec Logo & Réseaux Sociaux) */
     .header-top {
-      background-color: #ffffff;
+      background-color: var(--box-bg);
       padding: 1.5rem 2rem;
       display: flex;
       align-items: center;
@@ -82,7 +90,7 @@
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 1px;
-      color: #1a1a1a;
+      color: var(--text);
       text-decoration: none;
     }
 
@@ -110,12 +118,12 @@
       font-weight: bold;
     }
 
-    .social-icon.yt { 
-      background-color: #ff0000; 
+    .social-icon.yt {
+      background-color: #ff0000;
     }
 
-    .social-icon.insta { 
-      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); 
+    .social-icon.insta {
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
     }
 
     .social-icon.theme-toggle {
@@ -143,12 +151,15 @@
       align-items: center;
       justify-content: space-between;
       padding: 0 2rem;
+      gap: 1rem;
+      flex-wrap: wrap;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
       gap: 1.8rem;
+      flex-wrap: wrap;
     }
 
     .nav-links a {
@@ -178,6 +189,7 @@
       border-radius: 3px;
       border: 1px solid #444;
       background-color: #e5e5e5;
+      color: #1a1a1a;
       font-size: 0.85rem;
       outline: none;
     }
@@ -193,15 +205,10 @@
     /* HERO / EN-TÊTE PRINCIPAL */
     .hero { max-width: 800px; margin: 0 auto; padding: 4rem 1.5rem 2.5rem; text-align: center; background: var(--box-bg); border-bottom: 1px solid var(--line); }
     .hero-tag { display: inline-block; font-size: 0.78rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.5px; background: #faedcd; padding: 4px 10px; border-radius: var(--radius); margin-bottom: 1.2rem; }
-    .hero h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 600; line-height: 1.2; margin-bottom: 1rem; color: #1a1a1a; }
+    .hero h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 600; line-height: 1.2; margin-bottom: 1rem; color: var(--text); }
     .hero h1 em { font-style: normal; color: var(--accent); }
-    .hero p { color: var(--muted); font-size: 1.05rem; max-width: 560px; margin: 0 auto 2rem; }
-
-    .btn-row { display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; }
-    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 0.55rem 1rem; border-radius: var(--radius); font-size: 0.85rem; font-weight: 500; text-decoration: none; border: 1px solid var(--line); background: #fafafa; color: #333; transition: all .2s; }
-    .btn:hover { border-color: var(--accent); background: #fff; color: var(--accent); }
-    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-    .btn-primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #fff; }
+    .hero p { color: var(--muted); font-size: 1.05rem; max-width: 560px; margin: 0 auto 1.2rem; }
+    .hero-note { font-size: 0.88rem !important; }
 
     /* PARTENAIRES */
     .partners { max-width: 1000px; margin: 1.5rem auto 0; padding: 0 1.5rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
@@ -212,24 +219,18 @@
     .partner .ig img { max-width: 60px; height: auto; display: block; }
     .partner small { display: block; margin-top: 0.4rem; font-size: 0.68rem; color: var(--muted); line-height: 1.4; }
 
-    /* COMPTEURS ET STATS */
-    .stats-bar { max-width: 1000px; margin: 1.5rem auto; display: flex; justify-content: center; gap: 3rem; padding: 1rem 1.5rem; background: var(--box-bg); border: 1px solid var(--line); border-radius: var(--radius); }
-    .stat { text-align: center; }
-    .stat-n { font-family: 'Lora', serif; font-size: 1.8rem; font-weight: 700; color: var(--accent); display: block; line-height: 1; }
-    .stat-l { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
-
     /* SECTIONS GÉNÉRALES */
-    .section { max-width: 1000px; margin: 0 auto; padding: 3rem 1.5rem; background: var(--box-bg); border: 1px solid var(--line); margin-bottom: 2rem; border-radius: var(--radius); }
+    .section { max-width: 1000px; margin: 0 auto 2rem; padding: 3rem 1.5rem; background: var(--box-bg); border: 1px solid var(--line); border-radius: var(--radius); }
     .section-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--line); gap: 1rem; }
-    .section-title { font-size: 1.4rem; font-weight: 600; color: #222; }
+    .section-title { font-size: 1.4rem; font-weight: 600; color: var(--text); }
     .section-title .dot { color: var(--accent); }
     .see-all { font-size: 0.85rem; font-weight: 600; color: var(--muted); text-decoration: none; transition: color .2s; }
     .see-all:hover { color: var(--accent); }
 
     /* CARROUSEL D'ACTUALITÉS */
     .carousel-controls { display: flex; gap: 0.4rem; align-items: center; }
-    .carousel-btn { background: #fafafa; border: 1px solid var(--line); border-radius: var(--radius); color: #333; font-size: 1rem; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.2s; user-select: none; }
-    .carousel-btn:hover { border-color: var(--accent); color: var(--accent); background: #fff; }
+    .carousel-btn { background: var(--box-bg); border: 1px solid var(--line); border-radius: var(--radius); color: var(--text); font-size: 1rem; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.2s; user-select: none; }
+    .carousel-btn:hover { border-color: var(--accent); color: var(--accent); }
 
     .carousel-wrapper {
       overflow-x: auto;
@@ -252,54 +253,49 @@
       flex-direction: column;
       border: 1px solid var(--line);
       border-radius: var(--radius);
-      background: #fafafa;
+      background: var(--bg);
       padding: 1.2rem;
       transition: border-color .2s;
     }
     @media (max-width: 580px) { .news-card { width: 280px; } }
 
-   
+    .news-card:hover { border-color: var(--accent); }
 
-    .news-card:hover { border-color: var(--accent); background: #fff; }
- /* AJOUTE CES DEUX RÈGLES ICI */
     .news-thumb {
       width: 100%;
-      aspect-ratio: 16 / 9;
-      background: var(--line);
+      height: 150px;
+      background: #141414;
       border-radius: 2px;
       overflow: hidden;
       margin-bottom: 0.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
     }
+
     .news-thumb img {
-      width: 100%;
-      height: 100%;
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
       object-fit: contain;
-      object-position: center center;
       display: block;
     }
+
     /* STYLE SPÉCIFIQUE ENCART FOUNDATION */
     .news-card.foundation-card {
       position: relative;
       overflow: hidden;
-      background: linear-gradient(rgba(255, 255, 255, 0.93), rgba(255, 255, 255, 0.93)), url('box-art.png');
-      background-size: cover;
-      background-position: center;
-      transition: border-color .2s, background 0.3s;
+      background: url('box-art.png') center / cover no-repeat;
     }
     .news-card.foundation-card::before {
       content: "";
       position: absolute;
       inset: 0;
-      background-image: url('box-art.png');
-      background-size: cover;
-      background-position: center;
-      opacity: 0.10;
-      transition: opacity 0.3s ease;
+      background: var(--box-bg);
+      opacity: 0.92;
       pointer-events: none;
       z-index: 0;
-    }
-    .news-card.foundation-card:hover::before {
-      opacity: 0.18;
     }
     .news-card.foundation-card > * {
       position: relative;
@@ -308,7 +304,7 @@
 
     .news-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.6rem; }
     .news-date { font-size: 0.75rem; color: var(--muted); font-weight: 500; }
-    .news-title { font-family: 'Lora', serif; font-size: 1.05rem; font-weight: 600; color: #1a1a1a; margin-bottom: 0.5rem; line-height: 1.35; }
+    .news-title { font-family: 'Lora', serif; font-size: 1.05rem; font-weight: 600; color: var(--text); margin-bottom: 0.5rem; line-height: 1.35; }
     .news-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.5; margin-bottom: 0.8rem; }
     .news-details { font-size: 0.78rem; color: var(--muted); margin-bottom: 1rem; line-height: 1.45; }
     .news-details p { margin-bottom: 0.4rem; }
@@ -325,15 +321,15 @@
     @media (max-width: 880px) { .video-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 580px) { .video-grid { grid-template-columns: 1fr; } }
 
-    .video-card { display: flex; flex-direction: column; text-decoration: none; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #fff; transition: border-color .2s; }
+    .video-card { display: flex; flex-direction: column; text-decoration: none; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--box-bg); transition: border-color .2s; }
     .video-card:hover { border-color: var(--accent); }
-    .video-thumb { aspect-ratio: 16/9; background: #eee; position: relative; overflow: hidden; }
+    .video-thumb { aspect-ratio: 16/9; background: #141414; position: relative; overflow: hidden; }
     .video-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
     .play-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.3); opacity: 0; transition: opacity .2s; }
     .video-card:hover .play-overlay { opacity: 1; }
     .play-circle { width: 36px; height: 36px; border-radius: 50%; background: #fff; color: var(--accent); display: flex; align-items: center; justify-content: center; padding-left: 2px; font-size: 0.8rem; }
     .video-info { padding: 0.9rem; display: flex; flex-direction: column; flex: 1; }
-    .video-title { font-size: 0.9rem; font-weight: 600; line-height: 1.35; margin-bottom: 0.4rem; color: #222; }
+    .video-title { font-size: 0.9rem; font-weight: 600; line-height: 1.35; margin-bottom: 0.4rem; color: var(--text); }
     .video-desc { font-size: 0.78rem; color: var(--muted); line-height: 1.45; margin-bottom: 0.8rem; }
     .video-meta { margin-top: auto; display: flex; align-items: center; justify-content: space-between; font-size: 0.72rem; color: var(--muted); padding-top: 0.6rem; border-top: 1px solid var(--line); }
 
@@ -342,10 +338,10 @@
     /* BOUTON DÉROULANT VIDÉOS */
     .more-btn-container { text-align: center; margin-top: 1.8rem; }
     .toggle-videos-btn {
-      background: #fafafa;
+      background: var(--bg);
       border: 1px solid var(--line);
       border-radius: var(--radius);
-      color: #333;
+      color: var(--text);
       padding: 0.7rem 1.5rem;
       font-size: 0.88rem;
       font-weight: 600;
@@ -353,7 +349,6 @@
       transition: all 0.2s;
     }
     .toggle-videos-btn:hover {
-      background: #fff;
       border-color: var(--accent);
       color: var(--accent);
     }
@@ -377,22 +372,16 @@
 </head>
 <body>
 
-  <!-- ================================================================= -->
-  <!-- 📍 EN-TÊTE HAUT DE PAGE (Logo + Réseaux)                          -->
-  <!-- ================================================================= -->
- <header class="header-top">
-  <a href="https://ariagamingfr.github.io/ariagamingfr/" class="top-logo">ARIA<span>GAMINGFR</span></a>
+  <header class="header-top">
+    <a href="https://ariagamingfr.github.io/ariagamingfr/" class="top-logo">ARIA<span>GAMINGFR</span></a>
 
-  <div class="social-links">
-    <a href="https://www.youtube.com/@ariagamingfr" target="_blank" rel="noopener" class="social-icon yt" title="YouTube" aria-label="Chaîne YouTube AriaGamingFR">▶</a>
-    <a href="https://www.instagram.com/ariagamingfr/?hl=fr" target="_blank" rel="noopener" class="social-icon insta" title="Instagram" aria-label="Instagram AriaGamingFR">📸</a>
-    <button class="social-icon theme-toggle" title="Mode sombre/clair" aria-label="Basculer entre mode sombre et clair">☀️</button>
-  </div>
-</header>
+    <div class="social-links">
+      <a href="https://www.youtube.com/@ariagamingfr" target="_blank" rel="noopener" class="social-icon yt" title="YouTube" aria-label="Chaîne YouTube AriaGamingFR">▶</a>
+      <a href="https://www.instagram.com/ariagamingfr/?hl=fr" target="_blank" rel="noopener" class="social-icon insta" title="Instagram" aria-label="Instagram AriaGamingFR">📸</a>
+      <button type="button" class="social-icon theme-toggle" id="themeToggleBtn" title="Mode sombre/clair" aria-label="Basculer entre mode sombre et clair">☀️</button>
+    </div>
+  </header>
 
-<!-- ================================================================= -->
-  <!-- 📍 BANDE NOIRE DE NAVIGATION AVEC TOUS LES LIENS CORRIGÉS         -->
-  <!-- ================================================================= -->
   <nav class="main-nav">
     <div class="nav-container">
       <div class="nav-links">
@@ -404,39 +393,33 @@
         <a href="guide-going-medieval.html" target="_blank" rel="noopener">🏰 Going Medieval</a>
       </div>
 
-      <div class="nav-search">
-        <input type="text" placeholder="Rechercher...">
-        <button type="submit">🔍</button>
-      </div>
+      <form class="nav-search" id="siteSearchForm">
+        <input type="text" id="siteSearchInput" placeholder="Rechercher...">
+        <button type="submit" aria-label="Rechercher">🔍</button>
+      </form>
     </div>
   </nav>
 
-  <!-- ================================================================= -->
-  <!-- 📍 HERO (EN-TÊTE PRINCIPAL DE PRÉSENTATION)                       -->
-  <!-- ================================================================= -->
-<header class="hero">
-  <span class="hero-tag">Guides, tests &amp; gameplay · AriaGamingFR</span>
-  <h1>Guides &amp; tests de jeux vidéo <em>en français</em> : city-builders, RPG, survie &amp; indés</h1>
+  <section class="hero">
+    <span class="hero-tag">Guides, tests &amp; gameplay · AriaGamingFR</span>
+    <h1>Guides &amp; tests de jeux vidéo <em>en français</em> : city-builders, RPG, survie &amp; indés</h1>
 
-  <p>
-    Guides pas à pas, tests et analyses en français (sous-titres anglais) :
-    city-builders médiévaux comme
-    <a href="guide-manor-lords.html">Manor Lords</a>,
-    <a href="guide-foundation.html">Foundation</a> et
-    <a href="guide-going-medieval.html">Going Medieval</a>,
-    RPG historiques ou indépendants, jeux de survie, pépites indés
-    et grosses sorties du moment.
-  </p>
+    <p>
+      Guides pas à pas, tests et analyses en français (sous-titres anglais) :
+      city-builders médiévaux comme
+      <a href="guide-manor-lords.html">Manor Lords</a>,
+      <a href="guide-foundation.html">Foundation</a> et
+      <a href="guide-going-medieval.html">Going Medieval</a>,
+      RPG historiques ou indépendants, jeux de survie, pépites indés
+      et grosses sorties du moment.
+    </p>
 
-  <p class="hero-note">
-    Site indépendant et amateur créé par passion : avis personnels de joueuse
-    de longue date, sans prétention journalistique ni statut de presse professionnelle.
-  </p>
-</header>
+    <p class="hero-note">
+      Site indépendant et amateur créé par passion : avis personnels de joueuse
+      de longue date, sans prétention journalistique ni statut de presse professionnelle.
+    </p>
+  </section>
 
-  <!-- ================================================================= -->
-  <!-- 📍 BLOC DES PARTENAIRES (STEAM / INSTANT GAMING)                  -->
-  <!-- ================================================================= -->
   <div class="partners">
     <div class="partner">
       <a class="steam" href="https://steamcommunity.com/groups/ariagamingfr/curation" target="_blank" rel="noopener">🎮 Curateur Steam</a>
@@ -450,16 +433,6 @@
     </div>
   </div>
 
-  <!-- ================================================================= -->
-  <!-- 📍 BARRE DES STATISTIQUES                                         -->
-  <!-- ================================================================= -->
-
-  <!-- ================================================================= -->
-  <!-- 📍 SECTION ACTUALITÉS & SORTIES                                   -->
-  <!-- ================================================================= -->
-<!-- ================================================================= -->
-  <!-- 📍 SECTION ACTUALITÉS & SORTIES                                   -->
-  <!-- ================================================================= -->
   <section class="section" id="actu" style="margin-top: 2rem;">
     <div class="section-head">
       <h2 class="section-title">Actualités &amp; Sorties à venir<span class="dot">.</span></h2>
@@ -471,29 +444,29 @@
     </div>
 
     <div class="carousel-wrapper" id="newsCarouselWrapper">
-  <div class="carousel-track">
- <div class="news-thumb">
-  <img src="blind-descent-art.webp" alt="Blind Descent">
-</div>
-      <div class="news-header">
-        <span class="tag tag-actu">Actu</span>
-        <span class="news-date">01 déc. 2026</span>
-      </div>
-  <h3 class="news-title"> Le jeu d'aventure et de survie de science-fiction indé Blind Descent sort en accès anticipé le 02 décembre 2026.</h3>
+      <div class="carousel-track">
+        <div class="news-card" style="border-left: 4px solid var(--accent);">
+          <div class="news-thumb">
+            <img src="blind-descent-art.webp" alt="Blind Descent">
+          </div>
+          <div class="news-header">
+            <span class="tag tag-actu">Actu</span>
+            <span class="news-date">01 déc. 2026</span>
+          </div>
+          <h3 class="news-title">Le jeu d'aventure et de survie de science-fiction indé Blind Descent sort en accès anticipé le 02 décembre 2026.</h3>
+          <div class="news-details">
+            <p><strong>Genre :</strong> Survie / Science-fiction</p>
+            <p><strong>Format :</strong> Actu</p>
+          </div>
+          <div class="news-footer-guides">
+            <div class="news-guides-links">
+              <a class="news-guide-btn" href="blind-descent.html">▶ Lire l'article &amp; voir les vidéos</a>
+            </div>
+          </div>
+        </div>
 
-  <div class="news-details">
-    <p><strong>Genre :</strong> Survie / Science-fiction</p>
-    <p><strong>Format :</strong> Actu</p>
-  </div>
-  <div class="news-footer-guides">
-    <div class="news-guides-links">
-      <a class="news-guide-btn" href="blind-descent.html">▶ Lire l'article &amp; voir les vidéos</a>
-    </div>
-  </div>
-</div>
-        <!-- ENCART 1 - ACTU GTA 6 -->
-        <div class="news-thumb">
-     
+        <div class="news-card" style="border-left: 4px solid var(--accent);">
+          <div class="news-thumb">
             <img src="gta.jpg" alt="Grand Theft Auto VI">
           </div>
           <div class="news-header">
@@ -515,7 +488,6 @@
           </div>
         </div>
 
-        <!-- ENCART 2 - FOUNDATION -->
         <div class="news-card foundation-card">
           <div class="news-header">
             <span class="tag tag-sortie">Sortie DLC</span>
@@ -539,10 +511,9 @@
           </div>
         </div>
 
-        <!-- ENCART 3 - SILVER PINES -->
-        <div class="news-card" style="border-left: 4px solid var(--accent); background: #fdfcf9;">
-          <div style="width: 100%; height: 140px; background: #e0deda; border-radius: 2px; overflow: hidden; margin-bottom: 0.8rem;">
-            <img src="Silver Pines.png" alt="Silver Pines, un jeu d'horreur psychologique" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        <div class="news-card" style="border-left: 4px solid var(--accent);">
+          <div class="news-thumb">
+            <img src="Silver Pines.png" alt="Silver Pines, un jeu d'horreur psychologique">
           </div>
           <div class="news-header">
             <span class="tag tag-decouverte">Pépite Indé 🖋️</span>
@@ -563,10 +534,9 @@
           </div>
         </div>
 
-        <!-- ENCART 4 - PERMAFROST -->
-        <div class="news-card" style="border-left: 4px solid var(--accent); background: #fdfcf9;">
-          <div style="width: 100%; height: 140px; background: #e0deda; border-radius: 2px; overflow: hidden; margin-bottom: 0.8rem;">
-            <img src="Permafrost.png" alt="Permafrost" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        <div class="news-card" style="border-left: 4px solid var(--accent);">
+          <div class="news-thumb">
+            <img src="Permafrost.png" alt="Permafrost">
           </div>
           <div class="news-header">
             <span class="tag tag-decouverte">Sortie Actu</span>
@@ -587,14 +557,10 @@
             </div>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ================================================================= -->
-  <!-- 📍 SECTION MES VIDÉOS                                             -->
-  <!-- ================================================================= -->
   <section class="section" id="videos">
     <div class="section-head">
       <h2 class="section-title">Mes vidéos récentes<span class="dot">.</span></h2>
@@ -602,7 +568,6 @@
     </div>
 
     <div class="video-grid" id="videoGrid">
-      <!-- 3 Premières vidéos visibles -->
       <a class="video-card" href="https://youtu.be/2HwAAdiRI8o" target="_blank" rel="noopener">
         <div class="video-thumb"><img src="https://img.youtube.com/vi/2HwAAdiRI8o/mqdefault.jpg" alt="Servant of the Lake" loading="lazy"><div class="play-overlay"><div class="play-circle">▶</div></div></div>
         <div class="video-info">
@@ -630,7 +595,6 @@
         </div>
       </a>
 
-      <!-- 11 vidéos masquées -->
       <a class="video-card hidden" href="https://youtu.be/1e4DRMy1o7A" target="_blank" rel="noopener">
         <div class="video-thumb"><img src="https://img.youtube.com/vi/1e4DRMy1o7A/mqdefault.jpg" alt="Silver Pines" loading="lazy"><div class="play-overlay"><div class="play-circle">▶</div></div></div>
         <div class="video-info">
@@ -657,163 +621,70 @@
           <div class="video-meta"><span class="tag tag-preview">Preview</span><span>The Witcher 3</span></div>
         </div>
       </a>
-
-      <a class="video-card hidden" href="https://youtu.be/EgsuNLhmRHM" target="_blank" rel="noopener">
-        <div class="video-thumb"><img src="https://img.youtube.com/vi/EgsuNLhmRHM/mqdefault.jpg" alt="Going Medieval" loading="lazy"><div class="play-overlay"><div class="play-circle">▶</div></div></div>
-        <div class="video-info">
-          <p class="video-title">Going Medieval 1.0 — Guide Débutant FR</p>
-          <p class="video-desc">Tout ce qu'il faut savoir pour bien démarrer ta colonie médiévale dans la version 1.0.</p>
-          <div class="video-meta"><span class="tag tag-guide">Guide</span><span>Going Medieval</span></div>
-        </div>
-      </a>
-
-      <a class="video-card hidden" href="https://youtu.be/bqp1fVR527g" target="_blank" rel="noopener">
-        <div class="video-thumb"><img src="https://img.youtube.com/vi/bqp1fVR527g/mqdefault.jpg" alt="Life Below" loading="lazy"><div class="play-overlay"><div class="play-circle">▶</div></div></div>
-        <div class="video-info">
-          <p class="video-title">Life Below : Guide et Avis City-Builder Sous-Marin</p>
-          <p class="video-desc">Avis et guide sur Life Below, le city-builder sous-marin indé — ambiance chill et gestion.</p>
-          <div class="video-meta"><span class="tag tag-test">Test</span><span>Life Below</span></div>
-        </div>
-      </a>
-
-      <a class="video-card hidden" href="https://youtu.be/ISSc8oM8jXw" target="_blank" rel="noopener">
-        <div class="video-thumb"><img src="https://img.youtube.com/vi/ISSc8oM8jXw/mqdefault.jpg" alt="Subnautica 2" loading="lazy"><div class="play-overlay"><div class="play-circle">▶</div></div></div>
-        <div class="video-info">
-          <p class="video-title">Subnautica 2 : Guide de Démarrage</p>
-          <p class="video-desc">Guide de démarrage : ressources essentielles, crafts et conseils pour survivre sous les mers.</p>
-          <div class="video-meta"><span class="tag tag-guide">Guide</span><span>Subnautica 2</span></div>
-        </div>
-      </a>
-
-      <a class="video-card hidden" href="https://youtu.be/TXwnMiNSGrE" target="_blank" rel="noopener">
-        <div class="video-thumb"><img src="https://img.youtube.com/vi/TXwnMiNSGrE/mqdefault.jpg" alt="ASKA" loading="lazy"><div class="play-overlay"><div class="play-circle">▶</div></div></div>
-        <div class="video-info">
-          <p class="video-title">ASKA FR | Bien Démarrer sa Tribu Viking</p>
-          <p class="video-desc">Comment bien démarrer ta tribu viking, gérer tes ressources et progresser rapidement.</p>
-          <div class="video-meta"><span class="tag tag-guide">Guide</span><span>ASKA</span></div>
-        </div>
-      </a>
-
-      <a class="video-card hidden" href="https://youtu.be/DoY4sIuGMzU" target="_blank" rel="noopener">
-        <div class="video-thumb"><img src="https://img.youtube.com/vi/DoY4sIuGMzU/mqdefault.jpg" alt="Aether and Iron" loading="lazy"><div class="play-overlay"><div class="play-circle">▶</div></div></div>
-        <div class="video-info">
-          <p class="video-title">Test Aether and Iron — Gameplay Vidéo FR</p>
-          <p class="video-desc">Un RPG narratif à la Disco Elysium où l'on combat en voiture dans un univers unique.</p>
-          <div class="video-meta"><span class="tag tag-test">Test</span><span>Aether and Iron</span></div>
-        </div>
-      </a>
-
-      <a class="video-card hidden" href="https://youtu.be/dwuYf5HIyOU" target="_blank" rel="noopener">
-        <div class="video-thumb"><img src="https://img.youtube.com/vi/dwuYf5HIyOU/mqdefault.jpg" alt="Blake Manor" loading="lazy"><div class="play-overlay"><div class="play-circle">▶</div></div></div>
-        <div class="video-info">
-          <p class="video-title">Test The Séance of Blake Manor — Enquête Victorienne</p>
-          <p class="video-desc">Aventure narrative à la première personne et enquête dans un manoir victorien.</p>
-          <div class="video-meta"><span class="tag tag-test">Test</span><span>Blake Manor</span></div>
-        </div>
-      </a>
-
-      <a class="video-card hidden" href="https://youtu.be/RQAGFvoOGUQ" target="_blank" rel="noopener">
-        <div class="video-thumb"><img src="https://img.youtube.com/vi/RQAGFvoOGUQ/mqdefault.jpg" alt="Foundation" loading="lazy"><div class="play-overlay"><div class="play-circle">▶</div></div></div>
-        <div class="video-info">
-          <p class="video-title">FOUNDATION FR | L'essentiel pour une Cité Optimisée</p>
-          <p class="video-desc">Posez les fondations solides de votre économie pour bâtir un empire médiéval pérenne.</p>
-          <div class="video-meta"><span class="tag tag-guide">Guide</span><span>Foundation</span></div>
-        </div>
-      </a>
-
-      <a class="video-card hidden" href="https://youtu.be/7Lde4aejgqY" target="_blank" rel="noopener">
-        <div class="video-thumb"><img src="https://img.youtube.com/vi/7Lde4aejgqY/mqdefault.jpg" alt="Manor Lords" loading="lazy"><div class="play-overlay"><div class="play-circle">▶</div></div></div>
-        <div class="video-info">
-          <p class="video-title">Manor Lords – Bien Débuter sa Ville Médiévale</p>
-          <p class="video-desc">Guide débutant en français pour gérer au mieux sa colonie et son économie.</p>
-          <div class="video-meta"><span class="tag tag-guide">Guide</span><span>Manor Lords</span></div>
-        </div>
-      </a>
     </div>
 
     <div class="more-btn-container">
-      <button class="toggle-videos-btn" id="toggleVideosBtn">Afficher toutes les vidéos (+11)</button>
+      <button type="button" class="toggle-videos-btn" id="toggleVideosBtn">Afficher toutes les vidéos</button>
     </div>
   </section>
 
- <!-- ================================================================= -->
-  <!-- 📍 FOOTER                                                         -->
-  <!-- ================================================================= -->
   <footer>
-    <span class="view-counter" id="view-counter">…</span>
     <div class="footer-links">
       <a href="https://www.youtube.com/@ariagamingfr" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://steamcommunity.com/groups/ariagamingfr/curation" target="_blank" rel="noopener">Steam</a>
-      <a href="apropos.html">À propos</a>
-      <a href="mentions-legales.html">Mentions légales</a>
+      <a href="https://www.instagram.com/ariagamingfr/?hl=fr" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://steamcommunity.com/groups/ariagamingfr" target="_blank" rel="noopener">Steam</a>
     </div>
-    <p class="footer-copy">© 2026 Ariagamingfr — Tous droits réservés.</p>
+    <p class="footer-copy">AriaGamingFR — Guides &amp; tests indépendants en français.</p>
   </footer>
 
-  <!-- ================================================================= -->
-  <!-- 📍 SCRIPTS JAVASCRIPT                                             -->
-  <!-- ================================================================= -->
   <script>
-    document.addEventListener("DOMContentLoaded", function() {
-      const newsWrapper = document.getElementById('newsCarouselWrapper');
-      const newsPrevBtn = document.getElementById('newsPrevBtn');
-      const newsNextBtn = document.getElementById('newsNextBtn');
-      const cardWidth = 380;
+    const carouselWrapper = document.getElementById('newsCarouselWrapper');
+    const prevBtn = document.getElementById('newsPrevBtn');
+    const nextBtn = document.getElementById('newsNextBtn');
 
-      if (newsPrevBtn && newsNextBtn && newsWrapper) {
-        newsNextBtn.addEventListener('click', () => {
-          newsWrapper.scrollBy({ left: cardWidth, behavior: 'smooth' });
+    if (carouselWrapper && prevBtn && nextBtn) {
+      prevBtn.addEventListener('click', () => {
+        carouselWrapper.scrollBy({ left: -380, behavior: 'smooth' });
+      });
+      nextBtn.addEventListener('click', () => {
+        carouselWrapper.scrollBy({ left: 380, behavior: 'smooth' });
+      });
+    }
+
+    const toggleVideosBtn = document.getElementById('toggleVideosBtn');
+    const hiddenVideos = document.querySelectorAll('#videoGrid .video-card.hidden');
+    let videosExpanded = false;
+
+    if (toggleVideosBtn) {
+      toggleVideosBtn.addEventListener('click', () => {
+        videosExpanded = !videosExpanded;
+        hiddenVideos.forEach((card) => {
+          card.classList.toggle('hidden', !videosExpanded);
         });
+        toggleVideosBtn.textContent = videosExpanded ? 'Réduire la liste' : 'Afficher toutes les vidéos';
+      });
+    }
 
-        newsPrevBtn.addEventListener('click', () => {
-          newsWrapper.scrollBy({ left: -cardWidth, behavior: 'smooth' });
+    const themeToggleBtn = document.getElementById('themeToggleBtn');
+    if (themeToggleBtn) {
+      themeToggleBtn.addEventListener('click', () => {
+        document.body.classList.toggle('dark-mode');
+        themeToggleBtn.textContent = document.body.classList.contains('dark-mode') ? '🌙' : '☀️';
+      });
+    }
+
+    const searchForm = document.getElementById('siteSearchForm');
+    const searchInput = document.getElementById('siteSearchInput');
+    if (searchForm && searchInput) {
+      searchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const q = searchInput.value.trim().toLowerCase();
+        document.querySelectorAll('.news-card, .video-card').forEach((item) => {
+          const match = !q || item.textContent.toLowerCase().includes(q);
+          item.style.display = match ? '' : 'none';
         });
-      }
-
-      const toggleBtn = document.getElementById('toggleVideosBtn');
-      const hiddenCards = document.querySelectorAll('.video-card.hidden');
-      let isExpanded = false;
-
-      if (toggleBtn) {
-        toggleBtn.addEventListener('click', function() {
-          isExpanded = !isExpanded;
-          hiddenCards.forEach(card => {
-            card.style.display = isExpanded ? 'flex' : 'none';
-          });
-
-          if (isExpanded) {
-            toggleBtn.textContent = 'Réduire la liste';
-          } else {
-            toggleBtn.textContent = `Afficher toutes les vidéos (+${hiddenCards.length})`;
-            document.getElementById('videos').scrollIntoView({ behavior: 'smooth' });
-          }
-        });
-      }
-    });
-  </script>
-
-  <script>
-    (function () {
-      var el = document.getElementById('view-counter');
-      if (!el) return;
-
-      fetch('https://api.counterapi.dev/v1/ariagamingfr/accueil/up')
-        .then(function (r) {
-          if (!r.ok) throw new Error('HTTP ' + r.status);
-          return r.json();
-        })
-        .then(function (d) {
-          var n = Number(d && (d.count ?? d.value));
-          if (!isNaN(n) && n > 0) {
-            el.textContent = n + ' ' + (n > 1 ? 'vues' : 'vue');
-          } else {
-            el.style.display = 'none';
-          }
-        })
-        .catch(function () {
-          el.style.display = 'none';
-        });
-    })();
+      });
+    }
   </script>
 </body>
 </html>
