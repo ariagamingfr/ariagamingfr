@@ -258,8 +258,18 @@
     }
     @media (max-width: 580px) { .news-card { width: 280px; } }
 
-    .news-card:hover { border-color: var(--accent); background: #fff; }
+   
 
+    .news-card:hover { border-color: var(--accent); background: #fff; }
+ /* AJOUTE CES DEUX RÈGLES ICI */
+    .news-thumb {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--line);
+      border-radius: 2px;
+      overflow: hidden;
+      margin-bottom: 0.8rem;
+    }
     /* STYLE SPÉCIFIQUE ENCART FOUNDATION */
     .news-card.foundation-card {
       position: relative;
