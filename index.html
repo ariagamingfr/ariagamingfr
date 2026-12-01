@@ -440,47 +440,44 @@
   <!-- ================================================================= -->
   <!-- 📍 SECTION ACTUALITÉS & SORTIES                                   -->
   <!-- ================================================================= -->
-  <section class="section" id="actu" style="margin-top: 2rem;">
+ <section class="section" id="actu" style="margin-top: 2rem;">
     <div class="section-head">
       <h2 class="section-title">Actualités &amp; Sorties à venir<span class="dot">.</span></h2>
       <div class="carousel-controls">
-        <button class="carousel-btn" id="newsPrevBtn" title="Précédent">‹</button>
-        <button class="carousel-btn" id="newsNextBtn" title="Suivant">›</button>
+        <button type="button" class="carousel-btn" id="newsPrevBtn" title="Précédent" aria-label="Actualité précédente">‹</button>
+        <button type="button" class="carousel-btn" id="newsNextBtn" title="Suivant" aria-label="Actualité suivante">›</button>
         <a class="see-all" href="https://steamcommunity.com/groups/ariagamingfr/curation" target="_blank" rel="noopener" style="margin-left: 0.5rem;">Steam →</a>
       </div>
     </div>
 
     <div class="carousel-wrapper" id="newsCarouselWrapper">
       <div class="carousel-track">
-<!-- Video Card Actu GTA 6 -->
-<!-- ENCART 1 - ACTU GTA 6 -->
-<div class="news-card" style="border-left: 4px solid var(--accent); background: #fdfcf9;">
-  <div style="width: 100%; height: 140px; background: #e0deda; border-radius: 2px; overflow: hidden; margin-bottom: 0.8rem;">
-    <img src="gta.jpg" alt="Grand Theft Auto VI" style="width: 100%; height: 100%; object-fit: cover; display: block;">
-  </div>
-  <div class="news-header">
-    <span class="tag tag-actu">Actu</span>
-    <span class="news-date">24 nov. 2026</span>
-  </div>
-  <h3 class="news-title">GTA 6 : Peut-on aimer le jeu sans être fan de la licence ?</h3>
-  <p class="news-desc">
-    Premières heures dans l'État de Leonida avec Jason et Lucia : une narration soignée, un monde ouvert vivant et l'ADN de Red Dead Redemption 2 dans un univers contemporain.
-  </p>
-  <div class="news-details">
-    <p><strong>Genre :</strong> Action / Monde ouvert</p>
-    <p><strong>Format :</strong> Avis &amp; test vidéo sans spoil</p>
-  </div>
 
-   <div class="news-footer-guides">
-    <span class="news-footer-label">Lire l'article &amp; voir les vidéos :</span>
-    <div class="news-guides-links">
-      <a class="news-guide-btn" href="test-gta6-sans-spoil.html">▶ Regarder mon test sans spoil sur YouTube</a>
-    </div>
-  </div>
-</div>
+        <!-- ENCART 1 - ACTU GTA 6 -->
+        <div class="news-card" style="border-left: 4px solid var(--accent); background: #fdfcf9;">
+          <div style="width: 100%; height: 140px; background: #e0deda; border-radius: 2px; overflow: hidden; margin-bottom: 0.8rem;">
+            <img src="gta.jpg" alt="Grand Theft Auto VI" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+          </div>
+          <div class="news-header">
+            <span class="tag tag-actu">Actu</span>
+            <span class="news-date">24 nov. 2026</span>
+          </div>
+          <h3 class="news-title">GTA 6 : Peut-on aimer le jeu sans être fan de la licence ?</h3>
+          <p class="news-desc">
+            Premières heures dans l'État de Leonida avec Jason et Lucia : une narration soignée, un monde ouvert vivant et l'ADN de Red Dead Redemption 2 dans un univers contemporain.
+          </p>
+          <div class="news-details">
+            <p><strong>Genre :</strong> Action / Monde ouvert</p>
+            <p><strong>Format :</strong> Avis &amp; test vidéo sans spoil</p>
+          </div>
+          <div class="news-footer-guides">
+            <div class="news-guides-links">
+              <a class="news-guide-btn" href="test-gta6-sans-spoil.html">▶ Lire l'article &amp; voir les vidéos</a>
+            </div>
+          </div>
+        </div>
 
-
-        <!-- ENCART 1 - FOUNDATION -->
+        <!-- ENCART 2 - FOUNDATION -->
         <div class="news-card foundation-card">
           <div class="news-header">
             <span class="tag tag-sortie">Sortie DLC</span>
@@ -490,13 +487,11 @@
           <p class="news-desc">
             Le premier DLC majeur du jeu s'attaque à l'agriculture médiévale et à la fête des moissons !
           </p>
-
           <div class="news-details">
             <p><strong>Dev / Éditeur :</strong> Polymorph Games</p>
             <p><strong>Contenu DLC :</strong> Fermette commune (poulets, cochons, oies...), vergers (pommes, prunes, noisettes), fermes à navets &amp; choux, cidrerie, four de séchage, boucherie, aire de fête à la taverne.</p>
             <p><strong>MAJ Gratuite :</strong> optimisation, Taverne Élégante, ambiance lumineuse "Aube", refonte du registre royal, recherche par mots-clés.</p>
           </div>
-
           <div class="news-footer-guides">
             <span class="news-footer-label">Mes guides vidéo dédiés :</span>
             <div class="news-guides-links">
@@ -506,10 +501,10 @@
           </div>
         </div>
 
-        <!-- ENCART 2 - SILVER PINES -->
+        <!-- ENCART 3 - SILVER PINES -->
         <div class="news-card" style="border-left: 4px solid var(--accent); background: #fdfcf9;">
           <div style="width: 100%; height: 140px; background: #e0deda; border-radius: 2px; overflow: hidden; margin-bottom: 0.8rem;">
-            <img src="Silver Pines.png" alt="Visuel" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+            <img src="Silver Pines.png" alt="Silver Pines" style="width: 100%; height: 100%; object-fit: cover; display: block;">
           </div>
           <div class="news-header">
             <span class="tag tag-decouverte">Pépite Indé 🖋️</span>
@@ -526,13 +521,12 @@
           <div class="news-footer-guides">
             <span class="news-footer-label">Découvrir le test :</span>
             <div class="news-guides-links">
-  <a class="news-test-btn" href="silver-pines.html">Lire l'article et voir la vidéo</a>
-</div>
+              <a class="news-guide-btn" href="silver-pines.html">▶ Lire l'article et voir la vidéo</a>
             </div>
           </div>
         </div>
 
-        <!-- ENCART 3 - PERMAFROST -->
+        <!-- ENCART 4 - PERMAFROST -->
         <div class="news-card" style="border-left: 4px solid var(--accent); background: #fdfcf9;">
           <div style="width: 100%; height: 140px; background: #e0deda; border-radius: 2px; overflow: hidden; margin-bottom: 0.8rem;">
             <img src="Permafrost.png" alt="Permafrost" style="width: 100%; height: 100%; object-fit: cover; display: block;">
