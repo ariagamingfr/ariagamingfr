@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- SEO de base -->
-  <title>Blind Descent jeu de survie de science fiction</title>
-  <meta name="description" content="Actu sortie Jeux vidéo  Jeu de survie Décembre 2026">
-  <link rel="canonical" href="https://ariagamingfr.github.io/ariagamingfr/Blind-Descent.html">
+  <title>Blind Descent : jeu de survie de science-fiction | AriaGamingFR</title>
+  <meta name="description" content="Actu sortie jeux vidéo : Blind Descent, jeu de survie de science-fiction en accès anticipé dès décembre 2026.">
+  <link rel="canonical" href="https://ariagamingfr.github.io/ariagamingfr/blind-descent.html">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Ariagamingfr">
 
@@ -16,8 +16,8 @@
   <meta property="og:site_name" content="AriaGamingFR">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:title" content="Blind Descent, survie sous la surface de Mars">
-  <meta property="og:description" content="Actu sortie Jeux vidéo  Jeu de survie Décembre 2026">
-  <meta property="og:url" content="https://ariagamingfr.github.io/ariagamingfr/Blind-Descent.html">
+  <meta property="og:description" content="Actu sortie jeux vidéo : Blind Descent, jeu de survie de science-fiction en accès anticipé dès décembre 2026.">
+  <meta property="og:url" content="https://ariagamingfr.github.io/ariagamingfr/blind-descent.html">
   <meta property="og:image" content="https://ariagamingfr.github.io/ariagamingfr/blind-descent.jpg">
   <meta property="article:published_time" content="2026-12-01">
   <meta property="article:author" content="Ariagamingfr">
@@ -25,82 +25,68 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Blind Descent, survie sous la surface de Mars">
-  <meta name="twitter:description" content="Actu sortie Jeux vidéo  Jeu de survie Décembre 2026">
+  <meta name="twitter:description" content="Actu sortie jeux vidéo : Blind Descent, jeu de survie de science-fiction en accès anticipé dès décembre 2026.">
   <meta name="twitter:image" content="https://ariagamingfr.github.io/ariagamingfr/blind-descent.jpg">
 
   <!-- Données structurées -->
   <script type="application/ld+json">
   {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://ariagamingfr.github.io/ariagamingfr/Blind-Descent.html#article",
-      "headline": "Blind Descent, survie sous la surface de Mars",
-      "description": "Actu sortie Jeux vidéo  Jeu de survie Décembre 2026",
-      "inLanguage": "fr-FR",
-      "datePublished": "2026-12-01",
-      "dateModified": "2026-12-01",
-      "author": {
-        "@type": "Person",
-        "name": "Ariagamingfr",
-        "url": "https://ariagamingfr.github.io/ariagamingfr/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Ariagamingfr",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://ariagamingfr.github.io/ariagamingfr/logo.png"
-        }
-      },
-      "image": "https://ariagamingfr.github.io/ariagamingfr/blind-descent.jpg",
-      "about": {
-        "@type": "VideoGame",
-        "name": "Bind descent",
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://ariagamingfr.github.io/ariagamingfr/blind-descent.html#article",
+        "headline": "Blind Descent, survie sous la surface de Mars",
+        "description": "Actu sortie jeux vidéo : Blind Descent, jeu de survie de science-fiction en accès anticipé dès décembre 2026.",
+        "inLanguage": "fr-FR",
+        "datePublished": "2026-12-01",
+        "dateModified": "2026-12-01",
+        "author": {
+          "@type": "Person",
+          "name": "Ariagamingfr",
+          "url": "https://ariagamingfr.github.io/ariagamingfr/"
+        },
         "publisher": {
           "@type": "Organization",
-          "name": "META Publishing"
-        }
-      },
-      "video": {
-        "@id": "https://youtu.be/7sWTWuJXyIs#video"
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://ariagamingfr.github.io/ariagamingfr/Blind-Descent.html"
-      }
-    },
-    {
-      "@type": "VideoObject",
-      "@id": "https://youtu.be/7sWTWuJXyIs#video",
-      "name": "GTA 6 : Mon test sans spoil — Ariagamingfr",
-      "description": "Mon test vidéo sans spoil de GTA 6 sur PS5 standard.",
-      "thumbnailUrl": "https://i.ytimg.com/vi/7sWTWuJXyIs/hqdefault.jpg",
-      "embedUrl": "https://www.youtube.com/embed/7sWTWuJXyIs",
-      "contentUrl": "https://www.youtube.com/watch?v=7sWTWuJXyIs",
-      "inLanguage": "fr-FR",
-      "uploadDate": "2026-12-01"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Accueil",
-          "item": "https://ariagamingfr.github.io/ariagamingfr/"
+          "name": "Ariagamingfr",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://ariagamingfr.github.io/ariagamingfr/logo.png"
+          }
         },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Blind Descent, survie sous la surface de Mars",
-          "item": "https://ariagamingfr.github.io/ariagamingfr/Blind-Descent.html"
+        "image": "https://ariagamingfr.github.io/ariagamingfr/blind-descent.jpg",
+        "about": {
+          "@type": "VideoGame",
+          "name": "Blind Descent",
+          "publisher": {
+            "@type": "Organization",
+            "name": "META Publishing"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://ariagamingfr.github.io/ariagamingfr/blind-descent.html"
         }
-      ]
-    }
-  ]
-}
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Accueil",
+            "item": "https://ariagamingfr.github.io/ariagamingfr/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blind Descent, survie sous la surface de Mars",
+            "item": "https://ariagamingfr.github.io/ariagamingfr/blind-descent.html"
+          }
+        ]
+      }
+    ]
+  }
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -211,8 +197,6 @@
       margin-bottom: 2rem;
     }
 
-    .game-banner.solo { grid-template-columns: 1fr; }
-
     .game-banner::before {
       content: "";
       position: absolute;
@@ -307,46 +291,6 @@
       border: 1px solid var(--line);
     }
 
-    .article-figure figcaption {
-      margin-top: 0.4rem;
-      font-size: 0.78rem;
-      color: var(--muted);
-      text-align: center;
-    }
-
-    /* VIDÉO SOUS L'INTRO */
-    .personal-video-section {
-      max-width: 680px;
-      margin: 2rem auto;
-      padding: 1.5rem;
-      background: var(--bg);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      text-align: center;
-    }
-
-    .personal-video-section h2 {
-      font-size: 1.25rem;
-      margin-bottom: 1rem;
-      color: #1a1a1a;
-    }
-
-    .yt-direct-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 1rem;
-      padding: 0.65rem 1.2rem;
-      border-radius: var(--radius);
-      background: var(--accent);
-      color: #fff;
-      font-size: 0.88rem;
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    .yt-direct-btn:hover { background: var(--accent-dark); }
-
     /* SUITE DE L'ARTICLE */
     .suite-article {
       margin-top: 2rem;
@@ -362,13 +306,6 @@
     }
 
     .suite-article h2:first-child { margin-top: 0; }
-
-    .review-article ul { margin: 0.5rem 0 1.25rem 1.5rem; }
-
-    .review-article li {
-      margin-bottom: 0.45rem;
-      font-size: 0.98rem;
-    }
 
     .review-article a { color: var(--accent); }
 
@@ -439,14 +376,14 @@
     <a href="./#actu" class="back-link">← Retour aux actualités</a>
 
     <!-- Fiche du jeu -->
-    <section class="game-banner" style="background-image: url('blind-descent.jpg');" aria-label="Fiche du jeu Bind descent">
+    <section class="game-banner" style="background-image: url('blind-descent.jpg');" aria-label="Fiche du jeu Blind Descent">
       <div class="game-banner-info">
-        <p class="game-banner-title">Bind descent</p>
+        <p class="game-banner-title">Blind Descent</p>
         <p class="game-banner-genre">Jeu de survie</p>
         <div class="game-banner-meta">
-          <div>Développeur :  Pokuch</div>
-          <div>Éditeur :  META Publishing</div>
-          <div>Sortie :  2 déc. 2026 (Accès anticipé)</div>
+          <div>Développeur : Pokuch</div>
+          <div>Éditeur : META Publishing</div>
+          <div>Sortie : 2 déc. 2026 (Accès anticipé)</div>
           <div><a href="https://blinddescent.net/" target="_blank" rel="noopener">Site officiel</a></div>
         </div>
       </div>
@@ -454,7 +391,7 @@
       <div class="video-embed-box">
         <iframe
           src="https://www.youtube.com/embed/p2eJY6HyYmE"
-          title="Trailer officiel"
+          title="Trailer officiel Blind Descent"
           loading="lazy"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowfullscreen>
@@ -467,40 +404,23 @@
       <div class="review-meta">Publié le <time datetime="2026-12-01">1 déc. 2026</time> · Par Ariagamingfr</div>
 
       <!-- Introduction -->
-      <p>Blind Descent est un jeu d’aventure et de survie en monde ouvert de science fiction. Il est jouable en coopération jusqu’à 4 joueurs, qui se déroule dans les profondeurs souterraines de Mars. Il est développé par Pokuch un jeune studio de développement de jeux basé en Turquie. Leur objectif est de créer des jeux avec des concepts uniques, une direction artistique forte et un gameplay captivant.</p>
+      <p>Blind Descent est un jeu d’aventure et de survie en monde ouvert de science-fiction. Jouable en coopération jusqu’à 4 joueurs, il se déroule dans les profondeurs souterraines de Mars. Il est développé par Pokuch, un jeune studio de développement de jeux basé en Turquie dont l’objectif est de créer des jeux avec des concepts uniques, une direction artistique forte et un gameplay captivant.</p>
 
       <!-- Image avec texte alternatif -->
       <figure class="article-figure">
         <img
           src="blind-descent.jpg"
-          alt="Blind descent"
+          alt="Blind Descent : environnement souterrain martien"
           loading="lazy"
           decoding="async">
       </figure>
-
-      <!-- Ma vidéo -->
-      <div class="personal-video-section">
-        <h2>Mon test vidéo sans spoil sur YouTube</h2>
-        <div class="video-embed-box">
-          <iframe
-            src="https://www.youtube.com/embed/7sWTWuJXyIs"
-            title="GTA 6 : Mon test sans spoil — Ariagamingfr"
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen>
-          </iframe>
-        </div>
-        <a class="yt-direct-btn" href="https://youtu.be/7sWTWuJXyIs" target="_blank" rel="noopener">
-          ▶ Ouvrir la vidéo directement sur YouTube
-        </a>
-      </div>
 
       <!-- Suite de l’article -->
       <div class="suite-article">
         <h2>L'histoire</h2>
         <p>Vous et quelques coéquipiers avez entamé la descente dans une grotte martienne de 16 kilomètres de profondeur. En chemin, l’ascenseur s’écrase et seuls quelques survivants s’en sortent. Coupés de toute communication avec la surface, vous ne trouvez aucune trace de l’équipe de pionniers disparue que vous étiez venus chercher. En avançant dans le tunnel, vous découvrez alors quelque chose de totalement inattendu : un monde souterrain caché sous la surface de Mars, regorgeant de vie extraterrestre, de jungles denses et de phénomènes météorologiques étranges.</p>
 
-        <h2>Caractéristiques du gameplay (d'après les notes officielles):</h2>
+        <h2>Caractéristiques du gameplay (d'après les notes officielles)</h2>
         <p>Les profondeurs abritent un écosystème vivant, qui réagit à la moindre de vos actions. Il ne vous reste plus qu'à entreprendre un long voyage sous la surface de Mars, où votre survie dépendra de votre capacité à apprendre, à vous adapter et à former des symbioses.</p>
         <p>Survivez dans un vaste monde souterrain enfoui sous la surface martienne. Explorez des donjons périlleux et récoltez de précieuses ressources. Grimpez de manière dynamique et fabriquez des outils pour surmonter les obstacles. Avancez dans l’histoire pour percer les mystères des lieux et découvrir ce qu’il est advenu de l’équipe de pionniers. Construisez votre base et aménagez-la avec du mobilier, des établis et bien d’autres éléments. Marchez dans les pas des pionniers disparus pour élucider leur destin. Jouez en multijoueur avec vos amis jusqu’à 4 joueurs.</p>
       </div>
