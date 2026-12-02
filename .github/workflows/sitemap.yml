@@ -11,17 +11,17 @@ jobs:
   sitemap_job:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout the repo
+      - name: Checkout repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
-      - name: Generate the sitemap
+      - name: Generate sitemap.xml
         uses: cicirello/generate-sitemap@v1
         with:
-          base-url-path: https://ariagamingfr.github.io/
+          base-url-path: https://ariagamingfr.github.io/ariagamingfr/
 
-      - name: Commit and push sitemap.xml
+      - name: Commit and push changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
