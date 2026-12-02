@@ -19,7 +19,7 @@ jobs:
       - name: Generate sitemap.xml
         uses: cicirello/generate-sitemap@v1
         with:
-          base-url-path: https://ariagamingfr.github.io/ariagamingfr/
+          base-url-path: https://ariagamingfr.github.io/blog/
 
       - name: Commit and push changes
         run: |
