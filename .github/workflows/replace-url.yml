@@ -16,7 +16,10 @@ jobs:
 
       - name: Remplacer /ariagamingfr/ par /blog/
         run: |
-          git grep -lz '/ariagamingfr/' | xargs -0 -r sed -i 's|/ariagamingfr/|/blog/|g'
+          matches=$(git grep -lz '/ariagamingfr/' || true)
+          if [ -n "$matches" ]; then
+            printf '%s' "$matches" | xargs -0 -r sed -i 's|/ariagamingfr/|/blog/|g'
+          fi
 
       - name: Valider les modifications si nécessaire
         run: |
@@ -24,6 +27,6 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
             git add -A
-            git commit -m "chore: mise à jour du chemin vers /blog/"
+            git commit -m "chore: mise à jour des liens vers /blog/"
             git push
           fi
