@@ -12,11 +12,11 @@ jobs:
       contents: write
     steps:
       - name: Récupérer le dépôt
-        uses: uses: actions/checkout@v5
+        uses: actions/checkout@v5
 
-      - name: Remplacer /ariagamingfr/ par /blog/
+      - name: Remplacer /ariagamingfr/ par /blog/ (hors sitemap.xml)
         run: |
-          matches=$(git grep -lz '/ariagamingfr/' || true)
+          matches=$(git grep -lz '/ariagamingfr/' -- ':!sitemap.xml' || true)
           if [ -n "$matches" ]; then
             printf '%s' "$matches" | xargs -0 -r sed -i 's|/ariagamingfr/|/blog/|g'
           fi
