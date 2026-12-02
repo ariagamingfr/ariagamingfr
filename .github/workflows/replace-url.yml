@@ -1,0 +1,29 @@
+name: Remplacer ancien chemin
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  replace-path:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Remplacer /ariagamingfr/ par /blog/
+        run: |
+          git grep -lz '/ariagamingfr/' | xargs -0 -r sed -i 's|/ariagamingfr/|/blog/|g'
+
+      - name: Valider les modifications si nécessaire
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "chore: mise à jour du chemin vers /blog/"
+            git push
+          fi
