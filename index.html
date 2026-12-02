@@ -628,7 +628,7 @@
     </div>
   </section>
 
- <footer>
+<footer>
     <div class="footer-links">
       <a href="https://www.youtube.com/@ariagamingfr" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.instagram.com/ariagamingfr/?hl=fr" target="_blank" rel="noopener">Instagram</a>
@@ -638,3 +638,55 @@
     </div>
     <p class="footer-copy">AriaGamingFR — Guides &amp; tests indépendants en français.</p>
   </footer>
+
+  <script>
+    const carouselWrapper = document.getElementById('newsCarouselWrapper');
+    const prevBtn = document.getElementById('newsPrevBtn');
+    const nextBtn = document.getElementById('newsNextBtn');
+
+    if (carouselWrapper && prevBtn && nextBtn) {
+      prevBtn.addEventListener('click', () => {
+        carouselWrapper.scrollBy({ left: -380, behavior: 'smooth' });
+      });
+      nextBtn.addEventListener('click', () => {
+        carouselWrapper.scrollBy({ left: 380, behavior: 'smooth' });
+      });
+    }
+
+    const toggleVideosBtn = document.getElementById('toggleVideosBtn');
+    const hiddenVideos = document.querySelectorAll('#videoGrid .video-card.hidden');
+    let videosExpanded = false;
+
+    if (toggleVideosBtn) {
+      toggleVideosBtn.addEventListener('click', () => {
+        videosExpanded = !videosExpanded;
+        hiddenVideos.forEach((card) => {
+          card.classList.toggle('hidden', !videosExpanded);
+        });
+        toggleVideosBtn.textContent = videosExpanded ? 'Réduire la liste' : 'Afficher toutes les vidéos';
+      });
+    }
+
+    const themeToggleBtn = document.getElementById('themeToggleBtn');
+    if (themeToggleBtn) {
+      themeToggleBtn.addEventListener('click', () => {
+        document.body.classList.toggle('dark-mode');
+        themeToggleBtn.textContent = document.body.classList.contains('dark-mode') ? '🌙' : '☀️';
+      });
+    }
+
+    const searchForm = document.getElementById('siteSearchForm');
+    const searchInput = document.getElementById('siteSearchInput');
+    if (searchForm && searchInput) {
+      searchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const q = searchInput.value.trim().toLowerCase();
+        document.querySelectorAll('.news-card, .video-card').forEach((item) => {
+          const match = !q || item.textContent.toLowerCase().includes(q);
+          item.style.display = match ? '' : 'none';
+        });
+      });
+    }
+  </script>
+</body>
+</html>
