@@ -163,16 +163,12 @@
 .breadcrumb li + li::before { content: "›"; margin-right: 0.4rem; color: var(--muted); }
 .breadcrumb a { color: var(--muted); text-decoration: none; font-weight: 600; }
 .breadcrumb a:hover { color: var(--accent); }
-.breadcrumb [aria-current="page"] { color: var(--text); }
-      display: inline-block;
-      margin-bottom: 1rem;
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--muted);
-      text-decoration: none;
-    }
-
-    .back-link:hover { color: var(--accent); }
+    .breadcrumb { margin-bottom: 1rem; font-size: 0.85rem; }
+    .breadcrumb ol { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .breadcrumb li + li::before { content: "›"; margin-right: 0.4rem; color: var(--muted); }
+    .breadcrumb a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    .breadcrumb a:hover { color: var(--accent); }
+    .breadcrumb [aria-current="page"] { color: var(--text); }
 
     /* BANNIÈRE FICHE JEU + TRAILER */
     .game-banner {
