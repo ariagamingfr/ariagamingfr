@@ -35,11 +35,12 @@
   }
   </script>
 
-<!-- POLICES HISTOGAMES (Lora + Roboto) -->
+  <!-- POLICES HISTOGAMES (Lora + Roboto) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Roboto:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Roboto:wght@400;500;700&display=swap"></noscript>
+
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -152,27 +153,28 @@
       justify-content: space-between;
       padding: 0 2rem;
       gap: 1rem;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 1.8rem;
-      flex-wrap: wrap;
+      gap: 1.1rem;
+      flex-wrap: nowrap;
     }
 
-  .nav-links a {
+    .nav-links a {
       color: #ffffff;
       text-decoration: none;
-      font-size: 0.9rem;
+      font-size: 0.84rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.5px;
-      padding: 0.85rem 0.5rem;
+      padding: 0.85rem 0.25rem;
       min-height: 44px;
       display: inline-flex;
       align-items: center;
+      white-space: nowrap;
       transition: color 0.2s;
     }
 
@@ -188,6 +190,7 @@
     }
 
     .nav-search input {
+      width: 150px;
       padding: 0.35rem 0.6rem;
       border-radius: 3px;
       border: 1px solid #444;
@@ -205,6 +208,24 @@
       font-size: 0.9rem;
     }
 
+    @media (max-width: 1020px) {
+      .nav-container {
+        flex-wrap: wrap;
+        padding: 0.5rem 1rem;
+      }
+      .nav-links {
+        gap: 0.8rem;
+        flex-wrap: wrap;
+      }
+      .nav-search {
+        width: 100%;
+        padding-bottom: 0.5rem;
+      }
+      .nav-search input {
+        width: 100%;
+      }
+    }
+
     /* HERO / EN-TÊTE PRINCIPAL */
     .hero { max-width: 800px; min-height: 420px; margin: 0 auto; padding: 4rem 1.5rem 2.5rem; text-align: center; background: var(--box-bg); border-bottom: 1px solid var(--line); }
     .hero-tag { display: inline-block; font-size: 0.78rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.5px; background: #faedcd; padding: 4px 10px; border-radius: var(--radius); margin-bottom: 1.2rem; }
@@ -213,7 +234,7 @@
     .hero p { color: var(--muted); font-size: 1.05rem; max-width: 560px; margin: 0 auto 1.2rem; }
     .hero-note { font-size: 0.88rem !important; }
 
-  /* PARTENAIRES */
+    /* PARTENAIRES */
     .partners { max-width: 1000px; margin: 1.5rem auto 0; padding: 0 1.5rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
     .partner { background: var(--box-bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.8rem 1rem; max-width: 380px; flex: 1 1 260px; text-align: center; }
     .partner a { display: inline-flex; align-items: center; gap: 8px; padding: 0.3rem 0.6rem; border-radius: var(--radius); font-size: 0.82rem; font-weight: 600; text-decoration: none; }
@@ -221,7 +242,7 @@
     .partner .ig { background: #1a1a1a; color: #fff; }
     .partner .ig img { max-width: 60px; height: auto; display: block; filter: brightness(0) invert(1); }
     .partner .gog { background: #4a154b; color: #fff; }
-   .partner .gog img { max-width: 110px; max-height: 28px; width: auto; height: auto; display: block; filter: brightness(0) invert(1); }
+    .partner .gog img { max-width: 110px; max-height: 28px; width: auto; height: auto; display: block; filter: brightness(0) invert(1); }
     .partner small { display: block; margin-top: 0.4rem; font-size: 0.68rem; color: var(--muted); line-height: 1.4; }
 
     /* SECTIONS GÉNÉRALES */
@@ -232,7 +253,7 @@
     .see-all { font-size: 0.85rem; font-weight: 600; color: var(--muted); text-decoration: none; transition: color .2s; }
     .see-all:hover { color: var(--accent); }
 
-    /* CARROUSEL D'ACTUALITÉS */
+    /* CARROUSEL D'ACTUALITÉS & TESTS */
     .carousel-controls { display: flex; gap: 0.4rem; align-items: center; }
     .carousel-btn { background: var(--box-bg); border: 1px solid var(--line); border-radius: var(--radius); color: var(--text); font-size: 1rem; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.2s; user-select: none; }
     .carousel-btn:hover { border-color: var(--accent); color: var(--accent); }
@@ -393,6 +414,7 @@
         <a href="#">🏠</a>
         <a href="https://www.youtube.com/@ariagamingfr" target="_blank" rel="noopener" class="nav-yt">▶ Chaîne YouTube</a>
         <a href="#actu">📰 Actualités &amp; Sorties</a>
+        <a href="#tests">🖋️ Tests &amp; Avis</a>
         <a href="guide-manor-lords.html" target="_blank" rel="noopener">⭐ Manor Lords</a>
         <a href="guide-foundation.html">📜 Foundation</a>
         <a href="guide-going-medieval.html" target="_blank" rel="noopener">🏰 Going Medieval</a>
@@ -408,7 +430,7 @@
   <section class="hero">
     <span class="hero-tag">Guides, tests &amp; gameplay · AriaGamingFR</span>
     <h1>Guides &amp; tests de jeux vidéo <em>en français</em> : city-builders, RPG, survie &amp; indés</h1>
-<p>
+    <p>
       Guides pas à pas, tests et analyses en français&nbsp;:
       city-builders médiévaux comme
       <a href="guide-manor-lords.html">Manor Lords</a>,
@@ -436,25 +458,26 @@
     </div>
     <div class="partner">
       <a class="gog" href="https://adtr.co/zsu8xr" target="_blank" rel="noopener sponsored nofollow">
-      <img src="logo-gog.png" alt="GOG"><span>Jeux sans DRM</span>
+        <img src="logo-gog.png" alt="GOG"><span>Jeux sans DRM</span>
       </a>
       <small>*Lien affilié : commission reversée à Ariagamingfr sans surcoût pour vous.</small>
     </div>
   </div>
 
+  <!-- CARROUSEL 1 : ACTUALITÉS & SORTIES -->
   <section class="section" id="actu" style="margin-top: 2rem;">
     <div class="section-head">
       <h2 class="section-title">Actualités &amp; Sorties à venir<span class="dot">.</span></h2>
       <div class="carousel-controls">
         <button type="button" class="carousel-btn" id="newsPrevBtn" title="Précédent" aria-label="Actualité précédente">‹</button>
         <button type="button" class="carousel-btn" id="newsNextBtn" title="Suivant" aria-label="Actualité suivante">›</button>
-        <a class="see-all" href="https://steamcommunity.com/groups/blog/curation" target="_blank" rel="noopener" style="margin-left: 0.5rem;">Steam →</a>
+        <a class="see-all" href="https://steamcommunity.com/groups/ariagamingfr/curation" target="_blank" rel="noopener" style="margin-left: 0.5rem;">Steam →</a>
       </div>
     </div>
 
     <div class="carousel-wrapper" id="newsCarouselWrapper">
       <div class="carousel-track">
-<div class="news-card" style="border-left: 4px solid var(--accent);">
+        <div class="news-card" style="border-left: 4px solid var(--accent);">
           <div class="news-thumb">
             <img src="neosis-echoes.jpg" alt="Neosis Echoes">
           </div>
@@ -476,7 +499,7 @@
             </div>
           </div>
         </div>
-        
+
         <div class="news-card" style="border-left: 4px solid var(--accent);">
           <div class="news-thumb">
             <img src="blind-descent-art.jpg" alt="Blind Descent">
@@ -493,29 +516,6 @@
           <div class="news-footer-guides">
             <div class="news-guides-links">
               <a class="news-guide-btn" href="blind-descent.html">▶ Lire l'article &amp; voir les vidéos</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="news-card" style="border-left: 4px solid var(--accent);">
-          <div class="news-thumb">
-            <img src="gta.jpg" alt="Grand Theft Auto VI">
-          </div>
-          <div class="news-header">
-            <span class="tag tag-actu">Critique</span>
-            <span class="news-date">24 nov. 2026</span>
-          </div>
-          <h3 class="news-title">GTA 6 : Peut-on aimer le jeu sans être fan de la licence ?</h3>
-          <p class="news-desc">
-            Premières heures dans l'État de Leonida avec Jason et Lucia : une narration soignée, un monde ouvert vivant et l'ADN de Red Dead Redemption 2 dans un univers contemporain.
-          </p>
-          <div class="news-details">
-            <p><strong>Genre :</strong> Action / Monde ouvert</p>
-            <p><strong>Format :</strong> Avis &amp; test vidéo sans spoil</p>
-          </div>
-          <div class="news-footer-guides">
-            <div class="news-guides-links">
-              <a class="news-guide-btn" href="test-gta6-sans-spoil.html">▶ Lire l'article &amp; voir les vidéos</a>
             </div>
           </div>
         </div>
@@ -545,29 +545,6 @@
 
         <div class="news-card" style="border-left: 4px solid var(--accent);">
           <div class="news-thumb">
-            <img src="Silver Pines.png" alt="Silver Pines, un jeu d'horreur psychologique">
-          </div>
-          <div class="news-header">
-            <span class="tag tag-decouverte">Pépite Indé 🖋️</span>
-            <span class="news-date">Coup de cœur</span>
-          </div>
-          <h3 class="news-title">Silver Pines</h3>
-          <p class="news-desc">
-            J'ai testé SILVER PINES un survival horror metroidvania qui mélange l'ambiance de Twin Peaks et Silent Hill. Incarnez le détective Red Walker dans ce jeu indépendant stylé utilisant la rotoscopie.
-          </p>
-          <div class="news-details">
-            <p><strong>Genre :</strong> Aventure / Metroidvania 2.5D / Indé</p>
-            <p><strong>Pourquoi y jouer :</strong> Direction artistique, Ambiance.</p>
-          </div>
-          <div class="news-footer-guides">
-            <div class="news-guides-links">
-              <a class="news-guide-btn" href="silver-pines.html">▶ Lire l'article &amp; voir les vidéos</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="news-card" style="border-left: 4px solid var(--accent);">
-          <div class="news-thumb">
             <img src="Permafrost.png" alt="Permafrost">
           </div>
           <div class="news-header">
@@ -589,12 +566,75 @@
             </div>
           </div>
         </div>
-   <div class="news-card" style="border-left: 4px solid var(--accent);">
+      </div>
+    </div>
+  </section>
+
+  <!-- CARROUSEL 2 : TESTS & AVIS -->
+  <section class="section" id="tests">
+    <div class="section-head">
+      <h2 class="section-title">Tests &amp; Avis<span class="dot">.</span></h2>
+      <div class="carousel-controls">
+        <button type="button" class="carousel-btn" id="testsPrevBtn" title="Précédent" aria-label="Test précédent">‹</button>
+        <button type="button" class="carousel-btn" id="testsNextBtn" title="Suivant" aria-label="Test suivant">›</button>
+        <a class="see-all" href="https://steamcommunity.com/groups/ariagamingfr/curation" target="_blank" rel="noopener" style="margin-left: 0.5rem;">Steam →</a>
+      </div>
+    </div>
+
+    <div class="carousel-wrapper" id="testsCarouselWrapper">
+      <div class="carousel-track">
+        <div class="news-card" style="border-left: 4px solid var(--accent);">
+          <div class="news-thumb">
+            <img src="gta.jpg" alt="Grand Theft Auto VI">
+          </div>
+          <div class="news-header">
+            <span class="tag tag-test">Test · Critique</span>
+            <span class="news-date">24 nov. 2026</span>
+          </div>
+          <h3 class="news-title">GTA 6 : Peut-on aimer le jeu sans être fan de la licence ?</h3>
+          <p class="news-desc">
+            Premières heures dans l'État de Leonida avec Jason et Lucia : une narration soignée, un monde ouvert vivant et l'ADN de Red Dead Redemption 2 dans un univers contemporain.
+          </p>
+          <div class="news-details">
+            <p><strong>Genre :</strong> Action / Monde ouvert</p>
+            <p><strong>Format :</strong> Avis &amp; test vidéo sans spoil</p>
+          </div>
+          <div class="news-footer-guides">
+            <div class="news-guides-links">
+              <a class="news-guide-btn" href="test-gta6-sans-spoil.html">▶ Lire l'article &amp; voir les vidéos</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="news-card" style="border-left: 4px solid var(--accent);">
+          <div class="news-thumb">
+            <img src="Silver Pines.png" alt="Silver Pines, un jeu d'horreur psychologique">
+          </div>
+          <div class="news-header">
+            <span class="tag tag-test">Test · Pépite Indé 🖋️</span>
+            <span class="news-date">Coup de cœur</span>
+          </div>
+          <h3 class="news-title">Silver Pines</h3>
+          <p class="news-desc">
+            J'ai testé SILVER PINES un survival horror metroidvania qui mélange l'ambiance de Twin Peaks et Silent Hill. Incarnez le détective Red Walker dans ce jeu indépendant stylé utilisant la rotoscopie.
+          </p>
+          <div class="news-details">
+            <p><strong>Genre :</strong> Aventure / Metroidvania 2.5D / Indé</p>
+            <p><strong>Pourquoi y jouer :</strong> Direction artistique, Ambiance.</p>
+          </div>
+          <div class="news-footer-guides">
+            <div class="news-guides-links">
+              <a class="news-guide-btn" href="silver-pines.html">▶ Lire l'article &amp; voir les vidéos</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="news-card" style="border-left: 4px solid var(--accent);">
           <div class="news-thumb">
             <img src="aether-iron.png" alt="Aether &amp; Iron, RPG narratif et tactique">
           </div>
           <div class="news-header">
-            <span class="tag tag-decouverte">Pépite Indé 🖋️</span>
+            <span class="tag tag-test">Test · Pépite Indé 🖋️</span>
             <span class="news-date">Coup de cœur</span>
           </div>
           <h3 class="news-title">Aether &amp; Iron</h3>
@@ -615,6 +655,7 @@
     </div>
   </section>
 
+  <!-- VIDÉOS RÉCENTES -->
   <section class="section" id="videos">
     <div class="section-head">
       <h2 class="section-title">Mes vidéos récentes<span class="dot">.</span></h2>
@@ -682,45 +723,19 @@
     </div>
   </section>
 
-<footer>
+  <footer>
     <div class="footer-links">
-      <a href="https://www.youtube.com/@ariagamingfr" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://www.instagram.com/ariagamingfr/?hl=fr" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://steamcommunity.com/groups/ariagamingfr" target="_blank" rel="noopener">Steam</a>
-      <a href="apropos.html">À propos</a>
+      <a href="a-propos.html">À propos</a>
       <a href="mentions-legales.html">Mentions légales</a>
+      <a href="https://www.youtube.com/@ariagamingfr" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://steamcommunity.com/groups/ariagamingfr" target="_blank" rel="noopener">Steam</a>
+      <a href="https://www.instagram.com/blog/?hl=fr" target="_blank" rel="noopener">Instagram</a>
     </div>
-    <p class="footer-copy">AriaGamingFR — Guides &amp; tests indépendants en français.</p>
+    <p class="footer-copy">© 2026 AriaGamingFR — Tous droits réservés.</p>
   </footer>
 
   <script>
-    const carouselWrapper = document.getElementById('newsCarouselWrapper');
-    const prevBtn = document.getElementById('newsPrevBtn');
-    const nextBtn = document.getElementById('newsNextBtn');
-
-    if (carouselWrapper && prevBtn && nextBtn) {
-      prevBtn.addEventListener('click', () => {
-        carouselWrapper.scrollBy({ left: -380, behavior: 'smooth' });
-      });
-      nextBtn.addEventListener('click', () => {
-        carouselWrapper.scrollBy({ left: 380, behavior: 'smooth' });
-      });
-    }
-
-    const toggleVideosBtn = document.getElementById('toggleVideosBtn');
-    const hiddenVideos = document.querySelectorAll('#videoGrid .video-card.hidden');
-    let videosExpanded = false;
-
-    if (toggleVideosBtn) {
-      toggleVideosBtn.addEventListener('click', () => {
-        videosExpanded = !videosExpanded;
-        hiddenVideos.forEach((card) => {
-          card.classList.toggle('hidden', !videosExpanded);
-        });
-        toggleVideosBtn.textContent = videosExpanded ? 'Réduire la liste' : 'Afficher toutes les vidéos';
-      });
-    }
-
+    // Mode sombre / clair
     const themeToggleBtn = document.getElementById('themeToggleBtn');
     if (themeToggleBtn) {
       themeToggleBtn.addEventListener('click', () => {
@@ -729,16 +744,45 @@
       });
     }
 
-    const searchForm = document.getElementById('siteSearchForm');
-    const searchInput = document.getElementById('siteSearchInput');
-    if (searchForm && searchInput) {
-      searchForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const q = searchInput.value.trim().toLowerCase();
-        document.querySelectorAll('.news-card, .video-card').forEach((item) => {
-          const match = !q || item.textContent.toLowerCase().includes(q);
-          item.style.display = match ? '' : 'none';
+    // Contrôle des carrousels (Actualités & Tests)
+    function initCarousel(wrapperId, prevBtnId, nextBtnId) {
+      const wrapper = document.getElementById(wrapperId);
+      const prevBtn = document.getElementById(prevBtnId);
+      const nextBtn = document.getElementById(nextBtnId);
+      if (!wrapper || !prevBtn || !nextBtn) return;
+
+      const getStep = () => {
+        const card = wrapper.querySelector('.news-card');
+        const cardWidth = card ? card.offsetWidth : 360;
+        return Math.min(cardWidth + 19.2, Math.max(200, wrapper.clientWidth * 0.75));
+      };
+
+      prevBtn.addEventListener('click', () => {
+        const target = Math.max(0, wrapper.scrollLeft - getStep());
+        wrapper.scrollTo({ left: target, behavior: 'smooth' });
+      });
+
+      nextBtn.addEventListener('click', () => {
+        const maxScroll = wrapper.scrollWidth - wrapper.clientWidth;
+        const target = Math.min(maxScroll, wrapper.scrollLeft + getStep());
+        wrapper.scrollTo({ left: target, behavior: 'smooth' });
+      });
+    }
+
+    initCarousel('newsCarouselWrapper', 'newsPrevBtn', 'newsNextBtn');
+    initCarousel('testsCarouselWrapper', 'testsPrevBtn', 'testsNextBtn');
+
+    // Bouton afficher/masquer les vidéos
+    const toggleVideosBtn = document.getElementById('toggleVideosBtn');
+    const hiddenVideos = document.querySelectorAll('#videoGrid .video-card.hidden');
+    if (toggleVideosBtn && hiddenVideos.length > 0) {
+      let expanded = false;
+      toggleVideosBtn.addEventListener('click', () => {
+        expanded = !expanded;
+        hiddenVideos.forEach(card => {
+          card.style.display = expanded ? 'flex' : 'none';
         });
+        toggleVideosBtn.textContent = expanded ? 'Masquer les vidéos supplémentaires' : 'Afficher toutes les vidéos';
       });
     }
   </script>
