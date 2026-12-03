@@ -35,11 +35,11 @@
   }
   </script>
 
-  <!-- POLICES HISTOGAMES (Lora + Roboto) -->
+<!-- POLICES HISTOGAMES (Lora + Roboto) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Roboto:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Roboto:wght@400;500;700&display=swap"></noscript>
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -162,14 +162,17 @@
       flex-wrap: wrap;
     }
 
-    .nav-links a {
+  .nav-links a {
       color: #ffffff;
       text-decoration: none;
       font-size: 0.9rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.5px;
-      padding: 0.85rem 0;
+      padding: 0.85rem 0.5rem;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
       transition: color 0.2s;
     }
 
@@ -203,7 +206,7 @@
     }
 
     /* HERO / EN-TÊTE PRINCIPAL */
-    .hero { max-width: 800px; margin: 0 auto; padding: 4rem 1.5rem 2.5rem; text-align: center; background: var(--box-bg); border-bottom: 1px solid var(--line); }
+    .hero { max-width: 800px; min-height: 420px; margin: 0 auto; padding: 4rem 1.5rem 2.5rem; text-align: center; background: var(--box-bg); border-bottom: 1px solid var(--line); }
     .hero-tag { display: inline-block; font-size: 0.78rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.5px; background: #faedcd; padding: 4px 10px; border-radius: var(--radius); margin-bottom: 1.2rem; }
     .hero h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 600; line-height: 1.2; margin-bottom: 1rem; color: var(--text); }
     .hero h1 em { font-style: normal; color: var(--accent); }
