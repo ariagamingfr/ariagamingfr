@@ -390,6 +390,43 @@
     .tag-walkthrough { background: #edf9f0; color: #1e7e34; }
     .tag-sortie { background: #faedcd; color: #b84519; }
 
+    /* GUIDES & DOSSIERS (CARTES FIXES) */
+    .dossier-grid { display: grid; grid-template-columns: 1fr; gap: 1.2rem; }
+    .dossier-card {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      background: var(--bg);
+      overflow: hidden;
+      transition: border-color .2s;
+    }
+    .dossier-card:hover { border-color: var(--accent); }
+    .dossier-thumb {
+      width: 100%;
+      height: 100%;
+      min-height: 200px;
+      background: #141414;
+      overflow: hidden;
+    }
+    .dossier-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .dossier-body {
+      padding: 1.2rem 1.4rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    @media (max-width: 720px) {
+      .dossier-card { grid-template-columns: 1fr; }
+      .dossier-thumb { height: 180px; min-height: 180px; }
+    }
+
     /* FOOTER */
     footer { border-top: 1px solid var(--line); padding: 2rem 1.5rem; text-align: center; background: #2b2b2b; color: #aaa; margin-top: 3rem; }
     .footer-links { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 0.8rem; }
@@ -419,6 +456,7 @@
         <a href="https://www.youtube.com/@ariagamingfr" target="_blank" rel="noopener">Chaîne YouTube</a>
         <a href="#actu">Sélection &amp; actualités</a>
         <a href="#tests">Tests &amp; avis</a>
+        <a href="#dossiers">Guides &amp; dossiers</a>
         <a href="guide-manor-lords.html">Manor Lords</a>
         <a href="guide-foundation.html">Foundation</a>
         <a href="guide-going-medieval.html">Going Medieval</a>
@@ -659,6 +697,42 @@
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- GUIDES & DOSSIERS -->
+  <section class="section" id="dossiers">
+    <div class="section-head">
+      <h2 class="section-title">Guides &amp; Dossiers<span class="dot">.</span></h2>
+      <a class="see-all" href="guide-manor-lords.html">Tous les guides →</a>
+    </div>
+
+    <div class="dossier-grid">
+      <article class="dossier-card">
+        <div class="dossier-thumb">
+          <img src="manor-lords-apiculture.jpg" alt="L'apiculture dans Manor Lords" loading="lazy">
+        </div>
+        <div class="dossier-body">
+          <div class="news-header">
+            <span class="tag tag-guide">Manor Lords · Guide &amp; Histoire</span>
+            <span class="news-date">4 déc. 2026</span>
+          </div>
+          <h3 class="news-title">L'apiculture dans Manor Lords : entre gameplay et réalité historique</h3>
+          <p class="news-desc">
+            Ruchers d'arrière-cour en censive, apiculture forestière (<em>Zeidlerei</em>), pollinisation globale et hydromel : tour d'horizon complet du fonctionnement des abeilles en jeu et des repères historiques du Moyen Âge.
+          </p>
+          <div class="news-details">
+            <p><strong>Jeu :</strong> Manor Lords (Gestion / Stratégie médiévale)</p>
+            <p><strong>Thèmes :</strong> Censive, <em>Zeidlerei</em>, pollinisation, économie &amp; hydromel</p>
+          </div>
+          <div class="news-footer-guides">
+            <div class="news-guides-links">
+              <a class="news-guide-btn" href="apiculture-manor-lords.html">▶ Lire l'article complet</a>
+              <a class="news-guide-btn" href="https://youtu.be/PAhh4cdVVPQ" target="_blank" rel="noopener">▶ Voir ma vidéo dédiée sur YouTube</a>
+            </div>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
