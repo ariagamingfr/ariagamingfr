@@ -1,6 +1,0 @@
-racine-de-votre-depot/
-├── index.html
-├── manor-lords-apiculture.html
-├── style.css (ou dossier css/images)
-└── en/                              <-- Un dossier, pas une branche Git
-    └── manor-lords-beekeeping.html
