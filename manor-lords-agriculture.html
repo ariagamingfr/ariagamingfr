@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO de base -->
+  <title>L'agriculture dans Manor Lords : Guide gameplay avec points historiques</title>
+  <meta name="description" content="Guide complet sur l'agriculture dans Manor Lords (MAJ Fondations Rurales) : taille des champs, assolement triennal, saisons, engrais, battage et repères historiques médiévaux.">
+  <link rel="canonical" href="https://ariagaming.fr/manor-lords-agriculture.html">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="ariagaming.fr">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AriaGamingFR">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="L'agriculture dans Manor Lords : entre gameplay et réalité historique">
+  <meta property="og:description" content="Guide complet sur l'agriculture dans Manor Lords : rotation des cultures, saisons, engrais, battage et comparaison avec l'agriculture médiévale.">
+  <meta property="og:url" content="https://ariagaming.fr/manor-lords-agriculture.html">
+  <meta property="article:published_time" content="2026-12-05">
+  <meta property="article:author" content="Ariagamingfr">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="L'agriculture dans Manor Lords : entre gameplay et réalité historique">
+  <meta name="twitter:description" content="Guide complet sur l'agriculture dans Manor Lords : rotation des cultures, saisons, engrais, battage et comparaison avec l'agriculture médiévale.">
+
+  <!-- Données structurées -->
+  <script type="application/ld+json">
+  {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://ariagaming.fr/manor-lords-agriculture.html#article",
+      "headline": "L'agriculture dans Manor Lords : entre gameplay et réalité historique",
+      "description": "Guide complet sur l'agriculture dans Manor Lords (MAJ Fondations Rurales) : taille des champs, assolement triennal, saisons, engrais, battage et repères historiques médiévaux.",
+      "inLanguage": "fr-FR",
+      "datePublished": "2026-12-05",
+      "author": {
+        "@type": "Person",
+        "name": "Ariagamingfr",
+        "url": "https://ariagaming.fr/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Ariagamingfr",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://ariagaming.fr/logo.png"
+        }
+      },
+      "about": {
+        "@type": "VideoGame",
+        "name": "Manor Lords"
+      },
+      "video": {
+        "@id": "https://youtu.be/LNGCC6UFMzw#video"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://ariagaming.fr/manor-lords-agriculture.html"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://youtu.be/LNGCC6UFMzw#video",
+      "name": "Manor Lords : Le guide pour maîtriser l'agriculture (MAJ Fondations Rurales)",
+      "description": "Voici un guide complet pas à pas pour maîtriser l'agriculture dans Manor Lords avec l'update sur les fondations rurales et la refonte agricole. Au Programme : La taille idéale des champs, la rotation triennale des cultures, la gestion des ouvriers, collecte de fumier et fertilisation, les améliorations de la ferme et divers tips pour bien débuter sa zone agricole.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/LNGCC6UFMzw/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/LNGCC6UFMzw",
+      "contentUrl": "https://www.youtube.com/watch?v=LNGCC6UFMzw",
+      "inLanguage": "fr-FR",
+      "uploadDate": "2026-12-05"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://ariagaming.fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "L'agriculture dans Manor Lords : entre gameplay et réalité historique",
+          "item": "https://ariagaming.fr/manor-lords-agriculture.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f4f3f0;
+      --box-bg: #ffffff;
+      --text: #2c2c2c;
+      --muted: #666666;
+      --line: #dcdad5;
+      --accent: #b84519;
+      --accent-dark: #933714;
+      --radius: 4px;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    h1, h2, h3, .top-logo, .game-banner-title { font-family: 'Lora', serif; }
+
+    /* HEADER & NAV */
+    .header-top {
+      background: #fff;
+      padding: 1.2rem 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .top-logo {
+      font-size: 2rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: #1a1a1a;
+    }
+
+    .top-logo span { color: var(--accent); }
+
+    nav.main-nav {
+      background: #1c1c1c;
+      padding: 0.75rem 2rem;
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-inner a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-inner a:hover { color: var(--accent); }
+
+    /* CONTENEUR PRINCIPAL */
+    .page-wrap {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 1rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .back-link:hover { color: var(--accent); }
+
+    /* BANNIÈRE FICHE JEU + TRAILER */
+    .game-banner {
+      position: relative;
+      width: 100%;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background-color: #1a1a1a;
+      background-size: cover;
+      background-position: center;
+      color: #ffffff;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      align-items: center;
+      gap: 1.5rem;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .game-banner.solo { grid-template-columns: 1fr; }
+
+    .game-banner::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(15, 15, 18, 0.88) 0%, rgba(15, 15, 18, 0.68) 55%, rgba(15, 15, 18, 0.82) 100%);
+      z-index: 0;
+    }
+
+    .game-banner > * { position: relative; z-index: 1; }
+
+    .game-banner-info { text-align: center; }
+
+    .game-banner-title {
+      font-size: clamp(1.5rem, 3vw, 2.2rem);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 0.35rem;
+      color: #fff;
+    }
+
+    .game-banner-genre {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #f3b89b;
+      margin-bottom: 1rem;
+    }
+
+    .game-banner-meta {
+      font-size: 0.82rem;
+      line-height: 1.6;
+      color: #e6e4df;
+    }
+
+    .game-banner-meta a { color: #fff; text-decoration: underline; }
+
+    .video-embed-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: #000;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    .video-embed-box iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    /* BLOC ARTICLE */
+    .review-article {
+      background: var(--box-bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 2rem;
+    }
+
+    .review-article h1 {
+      font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+      color: #1a1a1a;
+      margin-bottom: 0.5rem;
+    }
+
+    .review-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .review-article p {
+      margin-bottom: 1.1rem;
+      font-size: 0.98rem;
+    }
+
+    /* IMAGE DANS L'ARTICLE */
+    .article-figure { margin: 1.5rem 0; }
+
+    .article-figure img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+    }
+
+    .article-figure figcaption {
+      margin-top: 0.4rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* VIDÉO SOUS L'INTRO */
+    .personal-video-section {
+      max-width: 680px;
+      margin: 2rem auto;
+      padding: 1.5rem;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      text-align: center;
+    }
+
+    .personal-video-section h2 {
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+      color: #1a1a1a;
+    }
+
+    .yt-direct-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 1rem;
+      padding: 0.65rem 1.2rem;
+      border-radius: var(--radius);
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .yt-direct-btn:hover { background: var(--accent-dark); }
+
+    /* SUITE DE L'ARTICLE */
+    .suite-article {
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .suite-article h2 {
+      font-size: 1.35rem;
+      color: #1a1a1a;
+      margin-top: 2rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .suite-article h2:first-child { margin-top: 0; }
+
+    .review-article ul { margin: 0.5rem 0 1.25rem 1.5rem; }
+
+    .review-article li {
+      margin-bottom: 0.45rem;
+      font-size: 0.98rem;
+    }
+
+    .review-article a { color: var(--accent); }
+
+    /* VOIR AUSSI */
+    .see-also {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.9rem;
+    }
+
+    .see-also h2 {
+      font-size: 1.1rem;
+      margin-bottom: 0.6rem;
+      color: #1a1a1a;
+    }
+
+    .see-also ul { margin: 0 0 0 1.25rem; }
+
+    .see-also a { color: var(--accent); font-weight: 500; }
+
+    .see-also a:hover { color: var(--accent-dark); }
+
+    /* PIED DE PAGE */
+    .site-footer {
+      max-width: 1000px;
+      margin: 2rem auto 2.5rem;
+      padding: 0 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .view-counter { opacity: 0.85; }
+
+    @media (max-width: 820px) {
+      .game-banner {
+        grid-template-columns: 1fr;
+        padding: 1.4rem;
+      }
+      .review-article { padding: 1.4rem; }
+      .site-footer {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header-top">
+    <a href="./" class="top-logo">ARIA<span>GAMINGFR</span></a>
+  </header>
+
+  <nav class="main-nav" aria-label="Navigation principale">
+    <div class="nav-inner">
+      <a href="./">🏠 Accueil</a>
+      <a href="https://www.youtube.com/@ariagamingfr" target="_blank" rel="noopener noreferrer">▶ Chaîne YouTube</a>
+      <a href="./#actu">📰 Actualités &amp; Sorties</a>
+    </div>
+  </nav>
+
+  <main class="page-wrap">
+    <a href="./#actu" class="back-link">← Retour aux actualités</a>
+
+    <!-- Fiche du jeu -->
+    <section class="game-banner solo" aria-label="Fiche du jeu Manor Lords">
+      <div class="game-banner-info">
+        <p class="game-banner-title">Manor Lords</p>
+        <p class="game-banner-genre">Stratégie · City-builder médiéval</p>
+        <div class="game-banner-meta">
+          Développeur : Slavic Magic · Éditeur : Hooded Horse · Plateforme : PC
+        </div>
+      </div>
+    </section>
+
+    <article class="review-article">
+      <h1>L'agriculture dans Manor Lords : entre gameplay et réalité historique</h1>
+      <div class="review-meta">Publié le <time datetime="2026-12-05">5 déc. 2026</time> · Par Ariagamingfr</div>
+
+      <!-- Introduction -->
+      <p>Si on veut bâtir un village prospère dans Manor Lords, très vite, il faut passer aux champs. Mais on ne plante pas n'importe quoi n'importe quand : il faut composer avec la qualité des sols, les saisons et les bras disponibles. Comme toujours dans ce jeu, on retrouve un équilibre intéressant entre des mécaniques inspirées du Moyen Âge et des choix pensés pour rendre la gestion accessible. Je fais le point sur le fonctionnement de l'agriculture dans le jeu, avec quelques repères historiques pour distinguer ce qui est fidèle à l'époque et ce qui est simplifié.</p>
+
+      <!-- Ma vidéo -->
+      <div class="personal-video-section">
+        <h2>Guide Manor Lords sur YouTube</h2>
+        <div class="video-embed-box">
+          <iframe
+            src="https://www.youtube.com/embed/LNGCC6UFMzw"
+            title="Manor Lords : Le guide pour maîtriser l'agriculture (MAJ Fondations Rurales)"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <a class="yt-direct-btn" href="https://youtu.be/LNGCC6UFMzw" target="_blank" rel="noopener noreferrer">
+          ▶ Ouvrir la vidéo directement sur YouTube
+        </a>
+      </div>
+
+      <!-- Suite de l’article -->
+      <div class="suite-article">
+        <figure class="article-figure">
+          <img src="manor-lords-champs.jpg" alt="Parcelles agricoles et champs cultivés dans Manor Lords" loading="lazy">
+          <figcaption>Organisation des champs et des zones cultivées dans Manor Lords.</figcaption>
+        </figure>
+
+        <h2>Les champs, la fertilité et la rotation des cultures</h2>
+        <p>Tout d'abord, comment fonctionne la culture des terres dans le jeu ? On trace des champs. Le jeu recommande des parcelles d'environ 1 morgen pour être efficace et précise qu'une famille peut s'occuper d'un champ de 0,5 morgen par mois. Rien n'est figé : il suffit d'adapter le nombre et la taille des champs selon le nombre de fermiers disponibles, le temps qu'il reste avant l'été, vos besoins qui augmentent avec la population et les zones de fertilité. On cultive différentes plantes selon la fertilité de la parcelle : blé, seigle, orge, lin ou avoine. Chaque parcelle a sa propre fertilité pour chaque culture, et cultiver le même groupe de cultures année après année fait chuter les rendements. Les cultures sont regroupées en 3 groupes de fertilité distincts :</p>
+        <ul>
+          <li><strong>Céréales à pain (blé et seigle) :</strong> elles partagent la même fertilité. Faire du blé puis du seigle sur la même parcelle puise dans la même réserve.</li>
+          <li><strong>Céréales de printemps (orge et avoine) :</strong> elles partagent également une fertilité commune entre elles.</li>
+          <li><strong>Lin :</strong> il possède sa propre fertilité à part, sans partager de réserve avec les deux groupes précédents.</li>
+        </ul>
+        <p>Pour éviter d'épuiser les sols, on organise une rotation sur plusieurs années (par exemple alterner céréales et jachère, ou varier les groupes de cultures selon la parcelle), tout en surveillant les niveaux de fertilité affichés sur la carte.</p>
+        <p><strong>Le point historique</strong> : Au Moyen Âge, l'assolement triennal était largement pratiqué dans de nombreuses régions d'Europe. Les terres cultivables étaient réparties en trois grandes soles : l'une consacrée aux céréales d'hiver, une autre aux cultures de printemps et la troisième laissée en jachère. Chaque année, les cultures changeaient de sole selon un cycle organisé, permettant de diversifier les productions et de limiter l'épuisement des terres.
+Le morgen est une ancienne unité de superficie agricole utilisée dans les régions germanophones. Son nom est directement lié au mot allemand Morgen, qui signifie « matin ». À l'origine, cette mesure correspondait approximativement à la surface qu'un paysan pouvait labourer en une matinée avec un attelage et une charrue. Sa valeur variait toutefois selon les régions et les traditions locales. Dans Manor Lords, cette ancienne unité sert à mesurer la superficie des parcelles agricoles.</p>
+
+        <h2>Le rythme des saisons et la gestion de la main-d'œuvre</h2>
+        <p>Contrairement à certains jeux de gestion où l'on n'a pas à se soucier du calendrier, l'agriculture dans Manor Lords suit un rythme saisonnier marqué. On laboure, on sème, on laisse pousser, puis on récolte et on bat le grain. Il faut adapter le nombre de familles de fermiers dans l'onglet saisonnier. À la récolte et aux semis, il faut beaucoup de bras.</p>
+        <p><strong>Le point historique</strong> : la vie rurale médiévale était effectivement dictée par les saisons et les travaux des champs, avec des pics d'activité très forts au moment des moissons et des semailles, et des tâches d'entretien ou de transformation plus calmes à d'autres périodes.</p>
+
+        <figure class="article-figure">
+          <img src="tableau-manor-lords.jpg" alt="Tableau récapitulatif des cultures, périodes de semis et groupes de fertilité dans Manor Lords" loading="lazy">
+          <figcaption>Récapitulatif des cycles de semis, de récolte et de fertilité des cultures.</figcaption>
+        </figure>
+
+        <h2>Céréales d'hiver et céréales de printemps : comment bien les gérer ?</h2>
+        <p>Lorsqu'on organise ses champs dans Manor Lords, il est important de distinguer le rythme des différentes cultures. Toutes les plantes ne se sèment pas ni ne réagissent de la même manière face aux saisons et à la qualité des terres.</p>
+        <p>Dans le jeu, les céréales comme le blé et le seigle sont idéales pour les semis d'automne. L'idée est de labourer et de semer entre septembre et novembre, juste après la moisson précédente. Les jeunes pousses passent alors l'hiver en terre avant de reprendre leur croissance dès le retour du printemps pour être récoltées à la fin de l'été.</p>
+        <p>À l'inverse, des cultures comme l'orge, l'avoine ou encore le lin s'intègrent dans un cycle de printemps. Le labour et les semailles ont lieu du mois de mars au mois de mai. Au 1er juin, si un semis est en cours, il est stoppé. Le rendement dépendra ensuite du temps de croissance restant avant la récolte d'automne.</p>
+        <p><strong>Le point historique</strong> : cette distinction entre « céréales d'hiver » et « de printemps » (qu'on appelait aussi les marsages, car semés autour du mois de mars) était la base même de l'agriculture médiévale. Répartir les semailles entre l'automne et le printemps permettait non seulement de mieux étaler le travail des paysans et des bœufs sur l'année, mais aussi de sécuriser les récoltes : si un hiver trop rude détruisait les semis d'automne, les cultures de printemps permettaient d'éviter la famine.</p>
+<figure class="article-figure">
+  <img src="cappenberg-ackerbau.jpg" alt="sculpture médiévale du XIIIe siècle illustrant le travail agricole et le labour (Exposition Das Erbe von Cappenberg)" loading="lazy">
+  <figcaption>Sculture médiévale d'agriculture et de labour du XIIIe siècle (Wikimedia Commons, CC0 1.0).</figcaption>
+</figure>
+        <h2>Les bœufs, le labour et l'organisation du village</h2>
+        <p>Pour travailler de plus grandes surfaces efficacement, l'aide d'un bœuf et d'une charrue fait une vraie différence par rapport au travail uniquement manuel. Un champ bien tracé, rectangulaire, semble faciliter le travail de l'IA (le jeu est en accès anticipé, c'est à prendre avec des pincettes). Le bœuf aide au labourage et au transport vers les lieux de stockage. À côté des grands champs, il ne faut pas oublier les arrière-cours des censives (potagers, vergers). Elles apportent une diversité alimentaire utile à l'évolution des censives.</p>
+        <p><strong>Le point historique</strong> : l'attelage de bœufs et la charrue lourde ont joué un rôle majeur dans l'exploitation des sols d'Europe du Nord et d'Allemagne. Et dans un village médiéval, les petits jardins attenants aux maisons complétaient les grandes cultures céréalières pour le quotidien des familles. Manor Lords reprend cette complémentarité entre grandes parcelles et jardins domestiques, tout en l'intégrant à son système de censives et de niveaux d'habitation.</p>
+
+        <h2>L'amendement et les engrais : redonner du souffle aux sols</h2>
+        <p>Au-delà de la simple jachère, Manor Lords permet aussi d'enrichir directement ses terres grâce au fumier et à l'engrais. Sur les parcelles en jachère où la fertilisation est activée, les fermiers peuvent venir épandre de l'engrais (en été). Le fumier est produit avec l'élevage mais aussi les enclos des censives (attribut fondation rurale). Il est transformé en engrais, puis acheminé vers les champs concernés par les travailleurs agricoles.</p>
+        <p><strong>Le point historique</strong> : au Moyen Âge, l'épandage du fumier était l'un des moyens les plus précieux pour entretenir la fertilité des champs, bien avant l'arrivée des engrais chimiques. Le bétail (bœufs, vaches, moutons, porcs) jouait un rôle essentiel : on récupérait ses déjections, souvent mêlées à de la litière de paille, pour enrichir les terres cultivées et compenser l'épuisement des sols.</p>
+
+        <h2>Le battage : transformer les gerbes en grain</h2>
+        <p>Une fois la moisson terminée en automne, le travail agricole n'est pas encore fini. Les paysans ramènent à la ferme des gerbes de céréales (blé, seigle, orge), mais celles-ci ne peuvent pas encore être envoyées au moulin ou à la malterie : il faut d'abord séparer le grain de la paille. Dans Manor Lords, cette étape se déroule directement à l'intérieur de la ferme. Sur la fiche du bâtiment, on peut régler la priorité de battage : en la laissant sur faible à l'automne, les familles privilégient d'abord les travaux extérieurs urgents.</p>
+        <p><strong>Le point historique</strong> : au Moyen Âge, le battage au fléau commençait dès la fin de l'été pour disposer rapidement de grain (notamment pour les semailles d'automne et les taxes seigneuriales), puis s'étalait sur l'automne et l'hiver. À l'abri dans la grange, les paysans frappaient les gerbes étalées sur l'aire de battage pour détacher les grains des épis, avant de procéder au vannage (lancer le grain en l'air dans un van pour que le vent emporte les enveloppes légères et la poussière).</p>
+
+        <h2>Transformer les récoltes : farine, pain, bière et lin</h2>
+        <p>Les ressources produites peuvent être intégrées dans des chaînes de production :</p>
+        <ul>
+          <li><strong>Les céréales panifiables (blé, seigle) :</strong> elles passent par le moulin pour devenir de la farine, puis par le four ou la boulangerie pour donner du pain. Le seigle est particulièrement intéressant quand les terres sont moins favorables à d'autres cultures.</li>
+          <li><strong>L'orge :</strong> elle permet de produire du malt puis de la bière, une ressource très utile pour la satisfaction des habitants et l'évolution des censives.</li>
+          <li><strong>Le lin :</strong> il sert à la filière textile pour produire des vêtements.</li>
+        </ul>
+        <p><strong>Le point historique</strong> : la transformation des céréales en farine puis en pain, la fabrication de la bière à base d'orge et le travail du lin sont des piliers bien réels de l'économie médiévale. Dans la réalité, les moulins, fours et brasseries étaient souvent soumis à des règles, taxes ou monopoles seigneuriaux (les banalités).</p>
+
+        <h2>Conclusion</h2>
+        <p>Au final, l'agriculture dans Manor Lords demande de l'anticipation, une bonne gestion de la main-d'œuvre au fil des saisons et un minimum d'attention à la fertilité des sols. Comme pour l'apiculture, le jeu s'appuie sur des bases historiques crédibles tout en simplifiant certains rouages pour garder une gestion vivante et agréable.</p>
+        <p>Article rédigé par ariagaming.fr — joueuse et curieuse d'histoire. </p>
+ <p>© 2026 ariagaming.fr — Tous droits réservés.</p>
+
+        <h2>Sources pour aller plus loin</h2>
+        <ul>
+<li>DHIALSACE – Bibliothèque nationale et universitaire de Strasbourg  https://dhialsace.bnu.fr/wiki/</li>
+          <li>Wikipédia — Assolement triennal</li>
+          <li>Google Arts &amp; Culture / Musée du Blé et du Pain — La culture du blé : moisson et battage</li>
+        </ul>
+      </div>
+
+      <!-- Maillage interne -->
+      <aside class="see-also" aria-label="Voir aussi">
+        <h2>Voir aussi sur AriaGamingFR</h2>
+        <ul>
+          <li><a href="manor-lords-apiculture.html">L'apiculture dans Manor Lords</a></li>
+          <li><a href="guide-going-medieval.html">Going Medieval</a></li>
+          <li><a href="guide-manor-lords.html">Manor Lords (guide)</a></li>
+        </ul>
+      </aside>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 ariagaming.fr</span>
+    <span class="view-counter" id="view-counter" aria-hidden="true">…</span>
+  </footer>
+
+  <script>
+    (function () {
+      var el = document.getElementById('view-counter');
+      fetch('https://api.counterapi.dev/v1/ariagamingfr-manor-lords-agriculture/vues/up')
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          var n = Number(d && d.count);
+          if (!isNaN(n)) {
+            el.textContent = n + ' ' + (n > 1 ? 'vues' : 'vue');
+            el.removeAttribute('aria-hidden');
+          } else {
+            el.style.display = 'none';
+          }
+        })
+        .catch(function () { el.style.display = 'none'; });
+    })();
+  </script>
+
+</body>
+</html>
